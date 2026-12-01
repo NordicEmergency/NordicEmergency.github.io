@@ -500,7 +500,7 @@ function visavisPage(lang) {
     <div class="container">
       <h2>${esc(v.security.heading)}</h2>
       <p>${esc(v.security.text)}</p>
-      <p><a href="${APP_URL}/sikkerhed">${esc(v.security.link_label)}</a></p>
+      <p><a href="${APP_URL}/security">${esc(v.security.link_label)}</a></p>
     </div>
   </section>
 
