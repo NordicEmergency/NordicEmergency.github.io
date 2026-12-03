@@ -583,7 +583,12 @@ function statusPage(lang) {
     uptime: s.uptime,
     no_incidents: s.no_incidents,
     ongoing: s.ongoing,
-    names: Object.fromEntries(statusConfig.services.map((svc) => [svc.id, s.services[svc.id].name])),
+    // Incidents name the service; where two share a name (Log ind), the description tells them apart.
+    names: Object.fromEntries(statusConfig.services.map((svc) => {
+      const t = s.services[svc.id]
+      const shared = statusConfig.services.filter((o) => s.services[o.id].name === t.name).length > 1
+      return [svc.id, shared ? t.description : t.name]
+    })),
   }
   const main = `
   <section class="status-hero">
