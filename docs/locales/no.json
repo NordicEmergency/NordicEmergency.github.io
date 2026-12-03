@@ -426,6 +426,7 @@
         "name": "NES Online",
         "description": "Portal for VR-trening"
       },
+      "nesonlinelogin": { "name": "Innlogging", "description": "Innlogging til NES Online" },
       "site": {
         "name": "nordicemergency.dk",
         "description": "Nettsted"
