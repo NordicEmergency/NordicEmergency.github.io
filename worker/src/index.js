@@ -5,6 +5,8 @@
 // A service is ok when all its probes pass, down when none does, degraded otherwise or when slow.
 // A worse state needs two checks in a row before it is shown; a recovery shows at once.
 // The data holds the current state, a count per day (90 days, Danish time) and the latest incidents.
+// KV keeps incidents for 90 days; the page is served only those ended in the last INCIDENTS_SHOWN_DAYS
+// (and any still ongoing), so the window can change later without losing history.
 //
 // KV is written only when something changes (a state, a pending check, an incident) and once an hour
 // as a heartbeat, not on every check: the free plan allows 1,000 writes a day for the whole account.
@@ -19,6 +21,7 @@ const SLOW_MS = 5_000
 const RETRY_DELAY_MS = 5_000
 const DAYS_KEPT = 90
 const INCIDENTS_KEPT = 30
+const INCIDENTS_SHOWN_DAYS = 14
 const RANK = { ok: 0, degraded: 1, down: 2 }
 
 async function probeOnce(url) {
@@ -228,7 +231,9 @@ export function serve(stored, now = new Date()) {
   const heartbeat = Date.parse(state.heartbeat)
   const alive = t - heartbeat <= HEARTBEAT_MS + 2 * PERIOD_MS
   const checkedAt = new Date(alive ? Math.max(heartbeat, slot(t - 60_000)) : heartbeat).toISOString()
-  return { checkedAt, intervalMinutes: config.interval_minutes, services: state.services, days, incidents: state.incidents }
+  const shownFrom = addDays(today, -(INCIDENTS_SHOWN_DAYS - 1))
+  const incidents = state.incidents.filter((x) => !x.end || danishDay(Date.parse(x.end)) >= shownFrom)
+  return { checkedAt, intervalMinutes: config.interval_minutes, services: state.services, days, incidents }
 }
 
 const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS' }
