@@ -410,7 +410,7 @@
     "history_end": "Heute",
     "uptime": "{pct} % Verfügbarkeit",
     "incidents_heading": "Letzte Vorfälle",
-    "no_incidents": "Keine Vorfälle in den letzten 90 Tagen.",
+    "no_incidents": "Keine Vorfälle in den letzten 14 Tagen.",
     "ongoing": "Andauernd",
     "contact": "Probleme, die hier nicht aufgeführt sind? Schreiben Sie an",
     "services": {

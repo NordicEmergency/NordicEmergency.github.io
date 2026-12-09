@@ -410,7 +410,7 @@
     "history_end": "Today",
     "uptime": "{pct}% uptime",
     "incidents_heading": "Recent incidents",
-    "no_incidents": "No incidents in the last 90 days.",
+    "no_incidents": "No incidents in the last 14 days.",
     "ongoing": "Ongoing",
     "contact": "Having problems that aren't listed here? Write to",
     "services": {

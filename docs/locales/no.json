@@ -410,7 +410,7 @@
     "history_end": "I dag",
     "uptime": "{pct} % oppetid",
     "incidents_heading": "Siste hendelser",
-    "no_incidents": "Ingen hendelser de siste 90 dagene.",
+    "no_incidents": "Ingen hendelser de siste 14 dagene.",
     "ongoing": "Pågående",
     "contact": "Opplever du problemer som ikke står her? Skriv til",
     "services": {
