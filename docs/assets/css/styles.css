@@ -536,8 +536,7 @@ a:hover { text-decoration: underline; }
   .section > .container > .faq { grid-column: 2; }
   .steps--pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-grid--text { grid-template-columns: minmax(0, 1fr); }
-  .hero-grid--text .hero-text { max-width: 760px; }
-  /* Lines run to the column's edge, as the tagline above does; pretty ends them early. */
+  /* The lead spans the container, flush with the cards below; pretty would end its lines early. */
   .hero-grid--text .hero-lead { text-wrap: wrap; }
 }
 
