@@ -504,14 +504,22 @@ function visavisPage(lang) {
     </div>
   </section>
 
-  <section id="faq" class="section">
+  <section id="standards" class="section">
+    <div class="container">
+      <h2>${esc(v.standards.heading)}</h2>
+      <p>${esc(v.standards.text)}</p>
+      <p><a href="${APP_URL}/standards">${esc(v.standards.link_label)}</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="section section-alt">
     <div class="container">
       <h2>${esc(v.faq.heading)}</h2>
       <div class="faq">${faq}</div>
     </div>
   </section>
 
-  <section id="contact" class="section section-alt">
+  <section id="contact" class="section">
     <div class="container">
       <h2>${esc(v.contact.heading)}</h2>
       <p>${esc(v.contact.text)}</p>
@@ -531,6 +539,7 @@ function visavisPage(lang) {
       applicationCategory: 'EducationalApplication',
       operatingSystem: 'Web browser',
       inLanguage: 'da',
+      featureList: v.features.items.map((f) => f.title),
       publisher: { '@id': ORG_ID },
     },
     {

@@ -54,6 +54,7 @@
           "Video- eller telefonsamtale med en AI-karakter",
           "Caser forankret i faglige rammeverk",
           "Poengsum, tilbakemelding og fokuspunkter hver gang",
+          "Oppgaver og forløp, også fra læringsplattformen deres",
           "Egne brukere, single sign-on og eget design"
         ],
         "icon": "video",
@@ -327,19 +328,51 @@
     },
     "features": {
       "heading": "For undervisere og organisasjonen",
-      "intro": "Undervisere bygger og tilpasser caser, og organisasjonen bestemmer selv hvem som har tilgang.",
+      "intro": "Undervisere bygger caser og legger opp treningen, og organisasjonen bestemmer selv hvem som har tilgang. Flere av funksjonene er tillegg som organisasjonen velger etter behov.",
       "items": [
         {
           "title": "Caser forankret i faglige rammeverk",
-          "text": "En case samler situasjonen, karakteren og kriteriene samtalen vurderes etter. En case kan vise hvem som har validert den faglig."
+          "text": "En case samler situasjonen, karakteren og de vektede kriteriene samtalen vurderes etter. Deltakerne kan lese faglig bakgrunnsmateriale på forhånd, og en case kan vise hvem som har validert den faglig."
+        },
+        {
+          "title": "Bygg casen med AI",
+          "text": "Beskriv casen med noen få linjer, eller ta utgangspunkt i deres egne dokumenter, så foreslår en språkmodell scenario, briefing, læringsmål og kriterier. Den kan også foreslå forbedringer til en eksisterende case. Underviseren godkjenner hvert forslag."
+        },
+        {
+          "title": "Karakteren kjenner materialet deres",
+          "text": "Last opp organisasjonens dokumenter eller legg til nettsider, så kan karakteren slå opp i dem under samtalen, for eksempel i retningslinjene deres."
+        },
+        {
+          "title": "Oppgaver og forløp",
+          "text": "Gi deltakerne én case eller et forløp av caser i rekkefølge, med grense for bestått, frist og påminnelser. Et trinn kan også være faglig materiale som skal leses. Neste trinn åpner når det forrige er bestått."
+        },
+        {
+          "title": "Automatisk tildeling",
+          "text": "En oppgave kan gis av seg selv: til deltakeren som scorer lavt på et kriterium, eller som repetisjon noen dager etter en bestått samtale. Før regelen slås på, ser underviseren hvem den ville ha truffet."
+        },
+        {
+          "title": "Fra læringsplattformen deres",
+          "text": "Moodle, Canvas, itslearning og andre plattformer med LTI 1.3 kan åpne caser direkte fra emnet uten egen innlogging, og karakteren sendes tilbake til plattformens karakterbok."
+        },
+        {
+          "title": "Samtalen i Teams, Zoom eller Meet",
+          "text": "Planlegg samtalen som et møte, så deltar karakteren selv på avtalt tidspunkt. Etterpå får deltakeren transkripsjon og vurdering som etter enhver annen samtale."
         },
         {
           "title": "Oversikt over utviklingen",
-          "text": "Undervisere følger deltakernes samtaler og resultater over tid. Deltakerne ser bare sine egne resultater."
+          "text": "Undervisere følger deltakernes samtaler og resultater over tid og ser gruppen på tvers av kriteriene. Deltakerne ser bare sine egne resultater."
+        },
+        {
+          "title": "Ta opp samtalen",
+          "text": "Deltakeren kan ta opp samtalen i sin egen nettleser og laste den ned som video, for eksempel til debriefing. Opptaket blir ikke lastet opp eller lagret hos oss."
+        },
+        {
+          "title": "Deres egen AI-assistent",
+          "text": "Undervisere kan koble sin egen AI-assistent, for eksempel Claude eller ChatGPT, til plattformen og la den lese og bygge caser, rammeverk og kriterier. Endringer må som utgangspunkt godkjennes først."
         },
         {
           "title": "Egne brukere og single sign-on",
-          "text": "Organisasjonen oppretter sine egne brukere og kan la dem logge inn med Microsoft-jobbkontoen sin."
+          "text": "Organisasjonen oppretter sine egne brukere og kan la dem logge inn med Microsoft-jobbkontoen sin. En case kan også sendes til en gjest med en lenke."
         },
         {
           "title": "Eget design",
@@ -349,8 +382,13 @@
     },
     "security": {
       "heading": "Sikkerhet og data",
-      "text": "Plattformen og databasen kjører på servere i EU. Video og stemme i samtalen leveres av en videoleverandør i USA, og teksten i samtalen evalueres av språkmodeller fra leverandørene organisasjonen bruker. Instruktører og administratorer logger inn med totrinnsbekreftelse, og en organisasjon kan begrense tilgangen til sitt eget nettverk.",
+      "text": "Plattformen og databasen kjører på servere i EU. Video og stemme i samtalen leveres av en videoleverandør i USA, og teksten i samtalen evalueres av språkmodeller fra leverandørene organisasjonen bruker. Instruktører og administratorer logger inn med totrinnsbekreftelse, og en organisasjon kan begrense tilgangen til sitt eget nettverk. Organisasjoner er holdt adskilt, så ingen ser en annens samtaler, og gamle samtaler kan slettes automatisk etter et antall måneder organisasjonen velger.",
       "link_label": "Les mer om sikkerhet i vis-à-vis (dansk)"
+    },
+    "standards": {
+      "heading": "Bygget etter anerkjente standarder",
+      "text": "vis-à-vis er bygget etter INACSL Healthcare Simulation Standards of Best Practice, ASPEs standarder for standardiserte pasienter og LTI 1.3 for læringsplattformer. Plattformen er ikke sertifisert eller akkreditert av organisasjonene bak standardene.",
+      "link_label": "Se hvordan vis-à-vis følger standardene (dansk)"
     },
     "faq": {
       "heading": "Spørsmål og svar",
@@ -368,12 +406,20 @@
           "a": "En språkmodell vurderer transkripsjonen av samtalen ut fra kriteriene casen bygger på. Du får en poengsum, konkret tilbakemelding på hva som gikk bra og mindre bra, og fokuspunkter til neste samtale."
         },
         {
+          "q": "Kan vi bruke det fra læringsplattformen vår?",
+          "a": "Ja. vis-à-vis kan legges til som eksternt verktøy med LTI 1.3 i for eksempel Moodle, Canvas og itslearning. Deltakerne åpner casen fra emnet, og karakteren sendes tilbake til karakterboken."
+        },
+        {
+          "q": "Kan karakteren bruke vårt eget materiale?",
+          "a": "Ja. Organisasjonen kan laste opp dokumenter eller legge til nettsider som karakteren kan slå opp i under samtalen, og undervisere kan bygge caser ut fra sine egne dokumenter."
+        },
+        {
           "q": "Erstatter det trening med skuespillere?",
           "a": "Nei, det supplerer den. Deltakerne kan ta den samme samtalen mange ganger, før og etter trening med simulerte pasienter, uten lokaler, skuespillere eller planlegging."
         },
         {
           "q": "Hva krever det teknisk?",
-          "a": "En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres."
+          "a": "En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres. Samtalen kan også holdes som møte i Teams, Zoom eller Meet."
         },
         {
           "q": "Hvordan kommer vi i gang?",

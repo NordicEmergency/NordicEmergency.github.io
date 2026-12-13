@@ -54,6 +54,7 @@
           "Video- oder Telefongespräch mit einer KI-Figur",
           "Fälle verankert in fachlichen Rahmenwerken",
           "Punktzahl, Feedback und Ansatzpunkte – jedes Mal",
+          "Aufgaben und Lernpfade, auch aus Ihrer Lernplattform",
           "Eigene Benutzer, Single Sign-on und eigenes Design"
         ],
         "icon": "video",
@@ -327,19 +328,51 @@
     },
     "features": {
       "heading": "Für Lehrende und Organisationen",
-      "intro": "Lehrende erstellen und passen Fälle an, und die Organisation entscheidet selbst, wer Zugang hat.",
+      "intro": "Lehrende erstellen Fälle und planen das Training, und die Organisation entscheidet selbst, wer Zugang hat. Mehrere Funktionen sind Zusatzoptionen, die die Organisation nach Bedarf wählt.",
       "items": [
         {
           "title": "Fälle verankert in fachlichen Rahmenwerken",
-          "text": "Ein Fall vereint die Situation, die Figur und die Kriterien, nach denen das Gespräch bewertet wird. Ein Fall kann zeigen, wer ihn fachlich validiert hat."
+          "text": "Ein Fall vereint die Situation, die Figur und die gewichteten Kriterien, nach denen das Gespräch bewertet wird. Lernende können fachliches Hintergrundmaterial vorab lesen, und ein Fall kann zeigen, wer ihn fachlich validiert hat."
+        },
+        {
+          "title": "Fälle mit KI erstellen",
+          "text": "Beschreiben Sie den Fall in wenigen Zeilen oder gehen Sie von Ihren eigenen Dokumenten aus, und ein Sprachmodell schlägt Szenario, Briefing, Lernziele und Kriterien vor. Es kann auch Verbesserungen für einen bestehenden Fall vorschlagen. Die Lehrenden genehmigen jeden Vorschlag."
+        },
+        {
+          "title": "Die Figur kennt Ihr Material",
+          "text": "Laden Sie die Dokumente der Organisation hoch oder fügen Sie Websites hinzu, und die Figur kann während des Gesprächs darin nachschlagen, zum Beispiel in Ihren Leitlinien."
+        },
+        {
+          "title": "Aufgaben und Lernpfade",
+          "text": "Geben Sie den Lernenden einen einzelnen Fall oder einen Pfad aus Fällen in fester Reihenfolge, mit Bestehensgrenze, Frist und Erinnerungen. Ein Schritt kann auch fachliches Material zum Lesen sein. Der nächste Schritt öffnet sich, sobald der vorige bestanden ist."
+        },
+        {
+          "title": "Automatische Zuweisung",
+          "text": "Eine Aufgabe kann von selbst vergeben werden: an Lernende, die bei einem Kriterium niedrig abschneiden, oder als Wiederholung einige Tage nach einem bestandenen Gespräch. Bevor die Regel eingeschaltet wird, sehen die Lehrenden, wen sie getroffen hätte."
+        },
+        {
+          "title": "Aus Ihrer Lernplattform",
+          "text": "Moodle, Canvas, itslearning und andere Plattformen mit LTI 1.3 können Fälle direkt aus dem Kurs ohne zusätzliche Anmeldung öffnen, und die Note wird an das Notenbuch der Plattform zurückgegeben."
+        },
+        {
+          "title": "Das Gespräch in Teams, Zoom oder Meet",
+          "text": "Planen Sie das Gespräch als Besprechung, und die Figur nimmt zur vereinbarten Zeit von selbst teil. Danach erhalten die Lernenden Transkript und Bewertung wie nach jedem anderen Gespräch."
         },
         {
           "title": "Fortschritt im Überblick",
-          "text": "Lehrende verfolgen die Gespräche und Ergebnisse der Lernenden über die Zeit. Lernende sehen nur ihre eigenen Ergebnisse."
+          "text": "Lehrende verfolgen die Gespräche und Ergebnisse der Lernenden über die Zeit und sehen die Gruppe über alle Kriterien hinweg. Lernende sehen nur ihre eigenen Ergebnisse."
+        },
+        {
+          "title": "Das Gespräch aufzeichnen",
+          "text": "Lernende können das Gespräch in ihrem eigenen Browser aufzeichnen und als Video herunterladen, zum Beispiel für das Debriefing. Die Aufzeichnung wird nicht hochgeladen und nicht bei uns gespeichert."
+        },
+        {
+          "title": "Ihr eigener KI-Assistent",
+          "text": "Lehrende können ihren eigenen KI-Assistenten, etwa Claude oder ChatGPT, mit der Plattform verbinden und ihn Fälle, Rahmenwerke und Kriterien lesen und erstellen lassen. Änderungen müssen standardmäßig erst genehmigt werden."
         },
         {
           "title": "Eigene Benutzer und Single Sign-on",
-          "text": "Die Organisation legt ihre eigenen Benutzer an und kann sie mit ihrem Microsoft-Arbeitskonto anmelden lassen."
+          "text": "Die Organisation legt ihre eigenen Benutzer an und kann sie mit ihrem Microsoft-Arbeitskonto anmelden lassen. Ein Fall kann auch per Link an einen Gast geschickt werden."
         },
         {
           "title": "Eigenes Design",
@@ -349,8 +382,13 @@
     },
     "security": {
       "heading": "Sicherheit und Daten",
-      "text": "Die Plattform und ihre Datenbank laufen auf Servern in der EU. Video und Stimme im Gespräch liefert ein Videoanbieter in den USA, und der Text des Gesprächs wird von Sprachmodellen der Anbieter bewertet, die die Organisation nutzt. Lehrende und Administratoren melden sich mit Zwei-Faktor-Authentifizierung an, und eine Organisation kann den Zugang auf ihr eigenes Netzwerk beschränken.",
+      "text": "Die Plattform und ihre Datenbank laufen auf Servern in der EU. Video und Stimme im Gespräch liefert ein Videoanbieter in den USA, und der Text des Gesprächs wird von Sprachmodellen der Anbieter bewertet, die die Organisation nutzt. Lehrende und Administratoren melden sich mit Zwei-Faktor-Authentifizierung an, und eine Organisation kann den Zugang auf ihr eigenes Netzwerk beschränken. Organisationen sind voneinander getrennt, sodass niemand die Gespräche einer anderen sieht, und alte Gespräche können nach einer von der Organisation gewählten Anzahl von Monaten automatisch gelöscht werden.",
       "link_label": "Mehr zur Sicherheit in vis-à-vis (Dänisch)"
+    },
+    "standards": {
+      "heading": "Nach anerkannten Standards gebaut",
+      "text": "vis-à-vis ist nach den INACSL Healthcare Simulation Standards of Best Practice, den ASPE-Standards für standardisierte Patienten und LTI 1.3 für Lernplattformen gebaut. Die Plattform ist von den Organisationen hinter den Standards nicht zertifiziert oder akkreditiert.",
+      "link_label": "So folgt vis-à-vis den Standards (Dänisch)"
     },
     "faq": {
       "heading": "Fragen und Antworten",
@@ -368,12 +406,20 @@
           "a": "Ein Sprachmodell bewertet das Transkript des Gesprächs anhand der Kriterien, auf denen der Fall aufbaut. Sie erhalten eine Punktzahl, konkretes Feedback dazu, was gut und weniger gut lief, und Ansatzpunkte für das nächste Gespräch."
         },
         {
+          "q": "Können wir es aus unserer Lernplattform nutzen?",
+          "a": "Ja. vis-à-vis lässt sich mit LTI 1.3 als externes Tool einbinden, zum Beispiel in Moodle, Canvas und itslearning. Die Lernenden öffnen den Fall aus dem Kurs, und die Note wird an das Notenbuch zurückgegeben."
+        },
+        {
+          "q": "Kann die Figur unser eigenes Material nutzen?",
+          "a": "Ja. Die Organisation kann Dokumente hochladen oder Websites hinzufügen, in denen die Figur während des Gesprächs nachschlagen kann, und Lehrende können Fälle aus ihren eigenen Dokumenten erstellen."
+        },
+        {
           "q": "Ersetzt es das Training mit Schauspielern?",
           "a": "Nein, es ergänzt es. Die Lernenden können dasselbe Gespräch viele Male führen, vor und nach dem Training mit Simulationspatienten, ohne Räume, Schauspieler oder Terminplanung."
         },
         {
           "q": "Was wird technisch benötigt?",
-          "a": "Ein Browser auf Computer, Tablet oder Telefon mit Mikrofon und Lautsprecher oder Headset. Es muss nichts installiert werden."
+          "a": "Ein Browser auf Computer, Tablet oder Telefon mit Mikrofon und Lautsprecher oder Headset. Es muss nichts installiert werden. Das Gespräch kann auch als Besprechung in Teams, Zoom oder Meet stattfinden."
         },
         {
           "q": "Wie fangen wir an?",
