@@ -54,6 +54,7 @@
           "Video- eller telefonsamtal med en AI-karaktär",
           "Fall förankrade i fackliga ramverk",
           "Resultat, återkoppling och fokuspunkter varje gång",
+          "Uppgifter och lärstigar, även från er lärplattform",
           "Egna användare, single sign-on och egen design"
         ],
         "icon": "video",
@@ -327,19 +328,51 @@
     },
     "features": {
       "heading": "För lärare och organisationen",
-      "intro": "Lärare bygger och anpassar fall, och organisationen bestämmer själv vem som har tillgång.",
+      "intro": "Lärare bygger fall och lägger upp träningen, och organisationen bestämmer själv vem som har tillgång. Flera av funktionerna är tillval som organisationen väljer efter behov.",
       "items": [
         {
           "title": "Fall förankrade i fackliga ramverk",
-          "text": "Ett fall samlar situationen, karaktären och kriterierna som samtalet bedöms efter. Ett fall kan visa vem som har validerat det fackligt."
+          "text": "Ett fall samlar situationen, karaktären och de viktade kriterier som samtalet bedöms efter. Deltagarna kan läsa fackligt bakgrundsmaterial i förväg, och ett fall kan visa vem som har validerat det fackligt."
+        },
+        {
+          "title": "Bygg fallet med AI",
+          "text": "Beskriv fallet med några rader, eller utgå från era egna dokument, så föreslår en språkmodell scenario, briefing, lärandemål och kriterier. Den kan också föreslå förbättringar av ett befintligt fall. Läraren godkänner varje förslag."
+        },
+        {
+          "title": "Karaktären känner ert material",
+          "text": "Ladda upp organisationens dokument eller lägg till webbplatser, så kan karaktären slå upp i dem under samtalet, till exempel i era riktlinjer."
+        },
+        {
+          "title": "Uppgifter och lärstigar",
+          "text": "Ge deltagarna ett enskilt fall eller en lärstig av fall i ordning, med godkäntgräns, deadline och påminnelser. Ett steg kan också vara fackligt material att läsa. Nästa steg öppnas när det föregående är godkänt."
+        },
+        {
+          "title": "Automatisk tilldelning",
+          "text": "En uppgift kan ges av sig själv: till den deltagare som får lågt resultat på ett kriterium, eller som repetition några dagar efter ett godkänt samtal. Innan regeln slås på ser läraren vem den skulle ha träffat."
+        },
+        {
+          "title": "Från er lärplattform",
+          "text": "Moodle, Canvas, itslearning och andra plattformar med LTI 1.3 kan öppna fall direkt från kursen utan separat inloggning, och betyget skickas tillbaka till plattformens betygsbok."
+        },
+        {
+          "title": "Samtalet i Teams, Zoom eller Meet",
+          "text": "Planera samtalet som ett möte, så deltar karaktären själv vid den avtalade tiden. Efteråt får deltagaren transkription och bedömning som efter vilket annat samtal som helst."
         },
         {
           "title": "Överblick över utvecklingen",
-          "text": "Lärare följer deltagarnas samtal och resultat över tid. Deltagarna ser bara sina egna resultat."
+          "text": "Lärare följer deltagarnas samtal och resultat över tid och ser gruppen över kriterierna. Deltagarna ser bara sina egna resultat."
+        },
+        {
+          "title": "Spela in samtalet",
+          "text": "Deltagaren kan spela in samtalet i sin egen webbläsare och ladda ner det som video, till exempel för debriefing. Inspelningen laddas inte upp och sparas inte hos oss."
+        },
+        {
+          "title": "Er egen AI-assistent",
+          "text": "Lärare kan koppla sin egen AI-assistent, till exempel Claude eller ChatGPT, till plattformen och låta den läsa och bygga fall, ramverk och kriterier. Ändringar måste som utgångspunkt godkännas först."
         },
         {
           "title": "Egna användare och single sign-on",
-          "text": "Organisationen skapar sina egna användare och kan låta dem logga in med sitt Microsoft-jobbkonto."
+          "text": "Organisationen skapar sina egna användare och kan låta dem logga in med sitt Microsoft-jobbkonto. Ett fall kan också skickas till en gäst med en länk."
         },
         {
           "title": "Egen design",
@@ -349,8 +382,13 @@
     },
     "security": {
       "heading": "Säkerhet och data",
-      "text": "Plattformen och databasen körs på servrar i EU. Video och röst i samtalet levereras av en videoleverantör i USA, och samtalets text utvärderas av språkmodeller från de leverantörer som organisationen använder. Instruktörer och administratörer loggar in med tvåstegsverifiering, och en organisation kan begränsa åtkomsten till sitt eget nätverk.",
+      "text": "Plattformen och databasen körs på servrar i EU. Video och röst i samtalet levereras av en videoleverantör i USA, och samtalets text utvärderas av språkmodeller från de leverantörer som organisationen använder. Instruktörer och administratörer loggar in med tvåstegsverifiering, och en organisation kan begränsa åtkomsten till sitt eget nätverk. Organisationer hålls åtskilda, så ingen ser en annans samtal, och gamla samtal kan raderas automatiskt efter ett antal månader som organisationen väljer.",
       "link_label": "Läs mer om säkerheten i vis-à-vis (danska)"
+    },
+    "standards": {
+      "heading": "Byggt efter erkända standarder",
+      "text": "vis-à-vis är byggt efter INACSL Healthcare Simulation Standards of Best Practice, ASPE:s standarder för standardiserade patienter och LTI 1.3 för lärplattformar. Plattformen är inte certifierad eller ackrediterad av organisationerna bakom standarderna.",
+      "link_label": "Se hur vis-à-vis följer standarderna (danska)"
     },
     "faq": {
       "heading": "Frågor och svar",
@@ -368,12 +406,20 @@
           "a": "En språkmodell bedömer transkriptionen av samtalet utifrån de kriterier som fallet bygger på. Du får ett resultat, konkret återkoppling på vad som gick bra och mindre bra, och fokuspunkter till nästa samtal."
         },
         {
+          "q": "Kan vi använda det från vår lärplattform?",
+          "a": "Ja. vis-à-vis kan läggas till som externt verktyg med LTI 1.3 i till exempel Moodle, Canvas och itslearning. Deltagarna öppnar fallet från kursen, och betyget skickas tillbaka till betygsboken."
+        },
+        {
+          "q": "Kan karaktären använda vårt eget material?",
+          "a": "Ja. Organisationen kan ladda upp dokument eller lägga till webbplatser som karaktären kan slå upp i under samtalet, och lärare kan bygga fall utifrån sina egna dokument."
+        },
+        {
           "q": "Ersätter det träning med skådespelare?",
           "a": "Nej, det kompletterar den. Deltagarna kan ta samma samtal många gånger, före och efter träning med simulerade patienter, utan lokaler, skådespelare eller planering."
         },
         {
           "q": "Vad krävs tekniskt?",
-          "a": "En webbläsare på dator, surfplatta eller telefon med mikrofon och högtalare eller headset. Inget behöver installeras."
+          "a": "En webbläsare på dator, surfplatta eller telefon med mikrofon och högtalare eller headset. Inget behöver installeras. Samtalet kan också hållas som möte i Teams, Zoom eller Meet."
         },
         {
           "q": "Hur kommer vi igång?",

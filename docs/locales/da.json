@@ -54,6 +54,7 @@
           "Video- eller telefonsamtale med en AI-karakter",
           "Cases forankret i faglige rammer",
           "Score, feedback og fokuspunkter hver gang",
+          "Opgaver og forløb, også fra jeres læringsplatform",
           "Egne brugere, single sign-on og eget design"
         ],
         "icon": "video",
@@ -327,19 +328,51 @@
     },
     "features": {
       "heading": "Til underviseren og organisationen",
-      "intro": "Undervisere bygger og tilpasser cases, og organisationen bestemmer selv, hvem der har adgang.",
+      "intro": "Undervisere bygger cases og tilrettelægger træningen, og organisationen bestemmer selv, hvem der har adgang. Flere af funktionerne er tilvalg, som organisationen vælger efter behov.",
       "items": [
         {
           "title": "Cases forankret i faglige rammer",
-          "text": "En case samler situationen, karakteren og de kriterier, samtalen vurderes efter. En case kan vise, hvem der har valideret den fagligt."
+          "text": "En case samler situationen, karakteren og de vægtede kriterier, samtalen vurderes efter. Kursisten kan læse fagligt baggrundsmateriale på forhånd, og en case kan vise, hvem der har valideret den fagligt."
+        },
+        {
+          "title": "Byg casen med AI",
+          "text": "Beskriv casen med få linjer, eller tag udgangspunkt i jeres egne dokumenter, så foreslår en sprogmodel scenarie, briefing, læringsmål og kriterier. Den kan også foreslå forbedringer til en eksisterende case. Underviseren godkender hvert forslag."
+        },
+        {
+          "title": "Karakteren kender jeres materiale",
+          "text": "Upload organisationens dokumenter eller tilføj hjemmesider, så kan karakteren slå op i dem under samtalen, fx jeres retningslinjer."
+        },
+        {
+          "title": "Opgaver og forløb",
+          "text": "Giv kursisterne en enkelt case eller et forløb af cases i rækkefølge, med beståelsesgrænse, frist og påmindelser. Et trin kan også være fagligt materiale, der skal læses. Næste trin åbner, når det forrige er bestået."
+        },
+        {
+          "title": "Automatisk tildeling",
+          "text": "En opgave kan gives af sig selv: til den kursist, der scorer lavt på et kriterium, eller som repetition nogle dage efter en bestået samtale. Før reglen slås til, ser underviseren, hvem den ville have ramt."
+        },
+        {
+          "title": "Fra jeres læringsplatform",
+          "text": "Moodle, Canvas, itslearning og andre platforme med LTI 1.3 kan åbne cases direkte fra kurset uden ekstra login, og karakteren sendes tilbage til platformens karakterbog."
+        },
+        {
+          "title": "Samtalen i Teams, Zoom eller Meet",
+          "text": "Planlæg samtalen som et møde, så deltager karakteren selv på det aftalte tidspunkt. Bagefter får kursisten udskrift og vurdering som efter enhver anden samtale."
         },
         {
           "title": "Overblik over udviklingen",
-          "text": "Undervisere følger kursisternes samtaler og resultater over tid. Kursister ser kun deres egne resultater."
+          "text": "Undervisere følger kursisternes samtaler og resultater over tid og ser holdet på tværs af kriterierne. Kursister ser kun deres egne resultater."
+        },
+        {
+          "title": "Optag samtalen",
+          "text": "Kursisten kan optage samtalen i sin egen browser og hente den som video, fx til debriefing. Optagelsen bliver ikke uploadet eller gemt hos os."
+        },
+        {
+          "title": "Jeres egen AI-assistent",
+          "text": "Undervisere kan koble deres egen AI-assistent, fx Claude eller ChatGPT, til platformen og lade den læse og bygge cases, rammer og kriterier. Ændringer skal som udgangspunkt godkendes først."
         },
         {
           "title": "Egne brugere og single sign-on",
-          "text": "Organisationen opretter sine egne brugere og kan lade dem logge ind med deres Microsoft-arbejdskonto."
+          "text": "Organisationen opretter sine egne brugere og kan lade dem logge ind med deres Microsoft-arbejdskonto. En case kan også sendes til en gæst med et link."
         },
         {
           "title": "Eget design",
@@ -349,8 +382,13 @@
     },
     "security": {
       "heading": "Sikkerhed og data",
-      "text": "Platformen og databasen kører på servere i EU. Video og stemme i samtalen leveres af en videoudbyder i USA, og samtalens tekst evalueres af sprogmodeller fra de udbydere, organisationen bruger. Instruktører og administratorer logger ind med totrinsbekræftelse, og en organisation kan begrænse adgangen til sit eget netværk.",
+      "text": "Platformen og databasen kører på servere i EU. Video og stemme i samtalen leveres af en videoudbyder i USA, og samtalens tekst evalueres af sprogmodeller fra de udbydere, organisationen bruger. Instruktører og administratorer logger ind med totrinsbekræftelse, og en organisation kan begrænse adgangen til sit eget netværk. Organisationer er adskilt, så ingen ser en andens samtaler, og gamle samtaler kan slettes automatisk efter et antal måneder, organisationen vælger.",
       "link_label": "Læs mere om sikkerhed i vis-à-vis"
+    },
+    "standards": {
+      "heading": "Bygget efter anerkendte standarder",
+      "text": "vis-à-vis er bygget efter INACSL Healthcare Simulation Standards of Best Practice, ASPE’s standarder for standardiserede patienter og LTI 1.3 for læringsplatforme. Platformen er ikke certificeret eller akkrediteret af organisationerne bag standarderne.",
+      "link_label": "Se, hvordan vis-à-vis følger standarderne"
     },
     "faq": {
       "heading": "Spørgsmål og svar",
@@ -368,12 +406,20 @@
           "a": "En sprogmodel vurderer udskriften af samtalen ud fra de kriterier, casen er bygget på. Du får en score, konkret feedback på, hvad der gik godt og mindre godt, og fokuspunkter til næste samtale."
         },
         {
+          "q": "Kan vi bruge det fra vores læringsplatform?",
+          "a": "Ja. vis-à-vis kan tilføjes som eksternt værktøj med LTI 1.3 i fx Moodle, Canvas og itslearning. Kursisterne åbner casen fra kurset, og karakteren sendes tilbage til karakterbogen."
+        },
+        {
+          "q": "Kan karakteren bruge vores eget materiale?",
+          "a": "Ja. Organisationen kan uploade dokumenter eller tilføje hjemmesider, som karakteren kan slå op i under samtalen, og undervisere kan bygge cases ud fra deres egne dokumenter."
+        },
+        {
           "q": "Erstatter det træning med skuespillere?",
           "a": "Nej, det supplerer den. Kursisterne kan tage den samme samtale mange gange, før og efter træning med simulationspatienter, uden lokaler, skuespillere eller planlægning."
         },
         {
           "q": "Hvad kræver det teknisk?",
-          "a": "En browser på computer, tablet eller telefon med mikrofon og højttaler eller headset. Der skal ikke installeres noget."
+          "a": "En browser på computer, tablet eller telefon med mikrofon og højttaler eller headset. Der skal ikke installeres noget. Samtalen kan også holdes som møde i Teams, Zoom eller Meet."
         },
         {
           "q": "Hvordan kommer vi i gang?",

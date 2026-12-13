@@ -54,6 +54,7 @@
           "Video or phone conversation with an AI character",
           "Cases grounded in professional frameworks",
           "Score, feedback and focus points every time",
+          "Assignments and learning paths, also from your learning platform",
           "Your own users, single sign-on and branding"
         ],
         "icon": "video",
@@ -327,19 +328,51 @@
     },
     "features": {
       "heading": "For educators and organisations",
-      "intro": "Educators build and adapt cases, and the organisation decides who has access.",
+      "intro": "Educators build cases and plan the training, and the organisation decides who has access. Several features are add-ons the organisation chooses as needed.",
       "items": [
         {
           "title": "Cases grounded in professional frameworks",
-          "text": "A case brings together the situation, the character and the criteria the conversation is evaluated against. A case can show who has validated it professionally."
+          "text": "A case brings together the situation, the character and the weighted criteria the conversation is evaluated against. Learners can read background material beforehand, and a case can show who has validated it professionally."
+        },
+        {
+          "title": "Build the case with AI",
+          "text": "Describe the case in a few lines, or start from your own documents, and a language model proposes the scenario, briefing, learning goals and criteria. It can also suggest improvements to an existing case. The educator approves each suggestion."
+        },
+        {
+          "title": "The character knows your material",
+          "text": "Upload the organisation’s documents or add websites, and the character can look things up in them during the conversation, for example your guidelines."
+        },
+        {
+          "title": "Assignments and learning paths",
+          "text": "Give learners a single case or a path of cases in order, with a pass mark, a deadline and reminders. A step can also be background material to read. The next step opens once the one before it is passed."
+        },
+        {
+          "title": "Automatic assignment",
+          "text": "An assignment can be given by itself: to the learner who scores low on a criterion, or as repetition some days after a passed conversation. Before the rule is switched on, the educator sees whom it would have reached."
+        },
+        {
+          "title": "From your learning platform",
+          "text": "Moodle, Canvas, itslearning and other platforms with LTI 1.3 can open cases straight from the course without a separate sign-in, and the grade is sent back to the platform’s gradebook."
+        },
+        {
+          "title": "The conversation in Teams, Zoom or Meet",
+          "text": "Plan the conversation as a meeting, and the character joins by itself at the agreed time. Afterwards the learner gets the transcript and evaluation as after any other conversation."
         },
         {
           "title": "Progress at a glance",
-          "text": "Educators follow learners’ conversations and results over time. Learners only see their own results."
+          "text": "Educators follow learners’ conversations and results over time and see the group across the criteria. Learners only see their own results."
+        },
+        {
+          "title": "Record the conversation",
+          "text": "Learners can record the conversation in their own browser and download it as a video, for example for debriefing. The recording is not uploaded or stored by us."
+        },
+        {
+          "title": "Your own AI assistant",
+          "text": "Educators can connect their own AI assistant, such as Claude or ChatGPT, to the platform and let it read and build cases, frameworks and criteria. By default, changes must be approved first."
         },
         {
           "title": "Your own users and single sign-on",
-          "text": "The organisation creates its own users and can let them sign in with their Microsoft work account."
+          "text": "The organisation creates its own users and can let them sign in with their Microsoft work account. A case can also be sent to a guest with a link."
         },
         {
           "title": "Your own branding",
@@ -349,8 +382,13 @@
     },
     "security": {
       "heading": "Security and data",
-      "text": "The platform and its database run on servers in the EU. Video and voice in the conversation are provided by a video provider in the USA, and the conversation’s text is evaluated by language models from the providers the organisation uses. Instructors and administrators sign in with two-step verification, and an organisation can limit access to its own network.",
+      "text": "The platform and its database run on servers in the EU. Video and voice in the conversation are provided by a video provider in the USA, and the conversation’s text is evaluated by language models from the providers the organisation uses. Instructors and administrators sign in with two-step verification, and an organisation can limit access to its own network. Organisations are kept apart, so no one sees another’s conversations, and old conversations can be deleted automatically after a number of months the organisation chooses.",
       "link_label": "Read more about security in vis-à-vis (Danish)"
+    },
+    "standards": {
+      "heading": "Built on recognised standards",
+      "text": "vis-à-vis is built on the INACSL Healthcare Simulation Standards of Best Practice, ASPE’s standards for standardized patients and LTI 1.3 for learning platforms. The platform is not certified or accredited by the organisations behind the standards.",
+      "link_label": "See how vis-à-vis follows the standards (Danish)"
     },
     "faq": {
       "heading": "Questions and answers",
@@ -368,12 +406,20 @@
           "a": "A language model evaluates the transcript of the conversation against the criteria the case is built on. You get a score, concrete feedback on what went well and less well, and focus points for the next conversation."
         },
         {
+          "q": "Can we use it from our learning platform?",
+          "a": "Yes. vis-à-vis can be added as an external tool with LTI 1.3 in, for example, Moodle, Canvas and itslearning. Learners open the case from the course, and the grade is sent back to the gradebook."
+        },
+        {
+          "q": "Can the character use our own material?",
+          "a": "Yes. The organisation can upload documents or add websites that the character can look things up in during the conversation, and educators can build cases from their own documents."
+        },
+        {
           "q": "Does it replace training with actors?",
           "a": "No, it complements it. Learners can take the same conversation many times, before and after training with simulated patients, without rooms, actors or scheduling."
         },
         {
           "q": "What does it need technically?",
-          "a": "A browser on a computer, tablet or phone with a microphone and a speaker or headset. Nothing needs to be installed."
+          "a": "A browser on a computer, tablet or phone with a microphone and a speaker or headset. Nothing needs to be installed. The conversation can also be held as a meeting in Teams, Zoom or Meet."
         },
         {
           "q": "How do we get started?",

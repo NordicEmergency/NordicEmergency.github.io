@@ -70,6 +70,20 @@
    "applicationCategory": "EducationalApplication",
    "operatingSystem": "Web browser",
    "inLanguage": "da",
+   "featureList": [
+    "Caser forankret i faglige rammeverk",
+    "Bygg casen med AI",
+    "Karakteren kjenner materialet deres",
+    "Oppgaver og forløp",
+    "Automatisk tildeling",
+    "Fra læringsplattformen deres",
+    "Samtalen i Teams, Zoom eller Meet",
+    "Oversikt over utviklingen",
+    "Ta opp samtalen",
+    "Deres egen AI-assistent",
+    "Egne brukere og single sign-on",
+    "Eget design"
+   ],
    "publisher": {
     "@id": "https://nordicemergency.dk/#organization"
    }
@@ -106,6 +120,22 @@
     },
     {
      "@type": "Question",
+     "name": "Kan vi bruke det fra læringsplattformen vår?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. vis-à-vis kan legges til som eksternt verktøy med LTI 1.3 i for eksempel Moodle, Canvas og itslearning. Deltakerne åpner casen fra emnet, og karakteren sendes tilbake til karakterboken."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan karakteren bruke vårt eget materiale?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Organisasjonen kan laste opp dokumenter eller legge til nettsider som karakteren kan slå opp i under samtalen, og undervisere kan bygge caser ut fra sine egne dokumenter."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Erstatter det trening med skuespillere?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -117,7 +147,7 @@
      "name": "Hva krever det teknisk?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres."
+      "text": "En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres. Samtalen kan også holdes som møte i Teams, Zoom eller Meet."
      }
     },
     {
@@ -202,27 +232,35 @@
   <section id="features" class="section">
     <div class="container">
       <h2>For undervisere og organisasjonen</h2>
-      <p>Undervisere bygger og tilpasser caser, og organisasjonen bestemmer selv hvem som har tilgang.</p>
-      <div class="steps steps--pairs"><div class="card"><h3>Caser forankret i faglige rammeverk</h3><p>En case samler situasjonen, karakteren og kriteriene samtalen vurderes etter. En case kan vise hvem som har validert den faglig.</p></div><div class="card"><h3>Oversikt over utviklingen</h3><p>Undervisere følger deltakernes samtaler og resultater over tid. Deltakerne ser bare sine egne resultater.</p></div><div class="card"><h3>Egne brukere og single sign-on</h3><p>Organisasjonen oppretter sine egne brukere og kan la dem logge inn med Microsoft-jobbkontoen sin.</p></div><div class="card"><h3>Eget design</h3><p>Plattformen kan kjøre på organisasjonens eget domene med egen logo og egne farger.</p></div></div>
+      <p>Undervisere bygger caser og legger opp treningen, og organisasjonen bestemmer selv hvem som har tilgang. Flere av funksjonene er tillegg som organisasjonen velger etter behov.</p>
+      <div class="steps steps--pairs"><div class="card"><h3>Caser forankret i faglige rammeverk</h3><p>En case samler situasjonen, karakteren og de vektede kriteriene samtalen vurderes etter. Deltakerne kan lese faglig bakgrunnsmateriale på forhånd, og en case kan vise hvem som har validert den faglig.</p></div><div class="card"><h3>Bygg casen med AI</h3><p>Beskriv casen med noen få linjer, eller ta utgangspunkt i deres egne dokumenter, så foreslår en språkmodell scenario, briefing, læringsmål og kriterier. Den kan også foreslå forbedringer til en eksisterende case. Underviseren godkjenner hvert forslag.</p></div><div class="card"><h3>Karakteren kjenner materialet deres</h3><p>Last opp organisasjonens dokumenter eller legg til nettsider, så kan karakteren slå opp i dem under samtalen, for eksempel i retningslinjene deres.</p></div><div class="card"><h3>Oppgaver og forløp</h3><p>Gi deltakerne én case eller et forløp av caser i rekkefølge, med grense for bestått, frist og påminnelser. Et trinn kan også være faglig materiale som skal leses. Neste trinn åpner når det forrige er bestått.</p></div><div class="card"><h3>Automatisk tildeling</h3><p>En oppgave kan gis av seg selv: til deltakeren som scorer lavt på et kriterium, eller som repetisjon noen dager etter en bestått samtale. Før regelen slås på, ser underviseren hvem den ville ha truffet.</p></div><div class="card"><h3>Fra læringsplattformen deres</h3><p>Moodle, Canvas, itslearning og andre plattformer med LTI 1.3 kan åpne caser direkte fra emnet uten egen innlogging, og karakteren sendes tilbake til plattformens karakterbok.</p></div><div class="card"><h3>Samtalen i Teams, Zoom eller Meet</h3><p>Planlegg samtalen som et møte, så deltar karakteren selv på avtalt tidspunkt. Etterpå får deltakeren transkripsjon og vurdering som etter enhver annen samtale.</p></div><div class="card"><h3>Oversikt over utviklingen</h3><p>Undervisere følger deltakernes samtaler og resultater over tid og ser gruppen på tvers av kriteriene. Deltakerne ser bare sine egne resultater.</p></div><div class="card"><h3>Ta opp samtalen</h3><p>Deltakeren kan ta opp samtalen i sin egen nettleser og laste den ned som video, for eksempel til debriefing. Opptaket blir ikke lastet opp eller lagret hos oss.</p></div><div class="card"><h3>Deres egen AI-assistent</h3><p>Undervisere kan koble sin egen AI-assistent, for eksempel Claude eller ChatGPT, til plattformen og la den lese og bygge caser, rammeverk og kriterier. Endringer må som utgangspunkt godkjennes først.</p></div><div class="card"><h3>Egne brukere og single sign-on</h3><p>Organisasjonen oppretter sine egne brukere og kan la dem logge inn med Microsoft-jobbkontoen sin. En case kan også sendes til en gjest med en lenke.</p></div><div class="card"><h3>Eget design</h3><p>Plattformen kan kjøre på organisasjonens eget domene med egen logo og egne farger.</p></div></div>
     </div>
   </section>
 
   <section id="security" class="section section-alt">
     <div class="container">
       <h2>Sikkerhet og data</h2>
-      <p>Plattformen og databasen kjører på servere i EU. Video og stemme i samtalen leveres av en videoleverandør i USA, og teksten i samtalen evalueres av språkmodeller fra leverandørene organisasjonen bruker. Instruktører og administratorer logger inn med totrinnsbekreftelse, og en organisasjon kan begrense tilgangen til sitt eget nettverk.</p>
+      <p>Plattformen og databasen kjører på servere i EU. Video og stemme i samtalen leveres av en videoleverandør i USA, og teksten i samtalen evalueres av språkmodeller fra leverandørene organisasjonen bruker. Instruktører og administratorer logger inn med totrinnsbekreftelse, og en organisasjon kan begrense tilgangen til sitt eget nettverk. Organisasjoner er holdt adskilt, så ingen ser en annens samtaler, og gamle samtaler kan slettes automatisk etter et antall måneder organisasjonen velger.</p>
       <p><a href="https://vis-a-vis.nordicemergency.dk/security">Les mer om sikkerhet i vis-à-vis (dansk)</a></p>
     </div>
   </section>
 
-  <section id="faq" class="section">
+  <section id="standards" class="section">
     <div class="container">
-      <h2>Spørsmål og svar</h2>
-      <div class="faq"><div class="faq-item"><h3>Hva er vis-à-vis?</h3><p>En plattform fra Nordic Emergency Solutions for å trene vanskelige samtaler med en AI-karakter på video eller telefon. Etter samtalen får du en vurdering ut fra casens faglige kriterier.</p></div><div class="faq-item"><h3>Hvem kan bruke det?</h3><p>Organisasjoner som utdanner ansatte innen helse og velferd, for eksempel sykehus, kommuner og utdanningsinstitusjoner. Organisasjonen oppretter brukerne sine, og deltakerne får tilgang gjennom den.</p></div><div class="faq-item"><h3>Hvordan blir samtalen vurdert?</h3><p>En språkmodell vurderer transkripsjonen av samtalen ut fra kriteriene casen bygger på. Du får en poengsum, konkret tilbakemelding på hva som gikk bra og mindre bra, og fokuspunkter til neste samtale.</p></div><div class="faq-item"><h3>Erstatter det trening med skuespillere?</h3><p>Nei, det supplerer den. Deltakerne kan ta den samme samtalen mange ganger, før og etter trening med simulerte pasienter, uten lokaler, skuespillere eller planlegging.</p></div><div class="faq-item"><h3>Hva krever det teknisk?</h3><p>En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres.</p></div><div class="faq-item"><h3>Hvordan kommer vi i gang?</h3><p>Ta kontakt, så viser vi deg plattformen og snakker om hvilke samtaler dere vil trene på. vis-à-vis er i beta, og vi hjelper gjerne til med de første casene.</p></div></div>
+      <h2>Bygget etter anerkjente standarder</h2>
+      <p>vis-à-vis er bygget etter INACSL Healthcare Simulation Standards of Best Practice, ASPEs standarder for standardiserte pasienter og LTI 1.3 for læringsplattformer. Plattformen er ikke sertifisert eller akkreditert av organisasjonene bak standardene.</p>
+      <p><a href="https://vis-a-vis.nordicemergency.dk/standards">Se hvordan vis-à-vis følger standardene (dansk)</a></p>
     </div>
   </section>
 
-  <section id="contact" class="section section-alt">
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <h2>Spørsmål og svar</h2>
+      <div class="faq"><div class="faq-item"><h3>Hva er vis-à-vis?</h3><p>En plattform fra Nordic Emergency Solutions for å trene vanskelige samtaler med en AI-karakter på video eller telefon. Etter samtalen får du en vurdering ut fra casens faglige kriterier.</p></div><div class="faq-item"><h3>Hvem kan bruke det?</h3><p>Organisasjoner som utdanner ansatte innen helse og velferd, for eksempel sykehus, kommuner og utdanningsinstitusjoner. Organisasjonen oppretter brukerne sine, og deltakerne får tilgang gjennom den.</p></div><div class="faq-item"><h3>Hvordan blir samtalen vurdert?</h3><p>En språkmodell vurderer transkripsjonen av samtalen ut fra kriteriene casen bygger på. Du får en poengsum, konkret tilbakemelding på hva som gikk bra og mindre bra, og fokuspunkter til neste samtale.</p></div><div class="faq-item"><h3>Kan vi bruke det fra læringsplattformen vår?</h3><p>Ja. vis-à-vis kan legges til som eksternt verktøy med LTI 1.3 i for eksempel Moodle, Canvas og itslearning. Deltakerne åpner casen fra emnet, og karakteren sendes tilbake til karakterboken.</p></div><div class="faq-item"><h3>Kan karakteren bruke vårt eget materiale?</h3><p>Ja. Organisasjonen kan laste opp dokumenter eller legge til nettsider som karakteren kan slå opp i under samtalen, og undervisere kan bygge caser ut fra sine egne dokumenter.</p></div><div class="faq-item"><h3>Erstatter det trening med skuespillere?</h3><p>Nei, det supplerer den. Deltakerne kan ta den samme samtalen mange ganger, før og etter trening med simulerte pasienter, uten lokaler, skuespillere eller planlegging.</p></div><div class="faq-item"><h3>Hva krever det teknisk?</h3><p>En nettleser på datamaskin, nettbrett eller telefon med mikrofon og høyttaler eller headset. Ingenting må installeres. Samtalen kan også holdes som møte i Teams, Zoom eller Meet.</p></div><div class="faq-item"><h3>Hvordan kommer vi i gang?</h3><p>Ta kontakt, så viser vi deg plattformen og snakker om hvilke samtaler dere vil trene på. vis-à-vis er i beta, og vi hjelper gjerne til med de første casene.</p></div></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
     <div class="container">
       <h2>Vil dere prøve vis-à-vis?</h2>
       <p>Ta kontakt, så viser vi plattformen og svarer på spørsmål om alt fra caser og pris til implementering hos dere.</p>
