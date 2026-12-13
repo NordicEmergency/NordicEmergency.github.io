@@ -526,9 +526,35 @@ a:hover { text-decoration: underline; }
   margin-bottom: 6px;
 }
 
-.faq-item + .faq-item { margin-top: 28px; }
-.faq-item h3 { font-size: 1.125rem; letter-spacing: -0.012em; margin: 0 0 6px; }
-.faq-item p { margin: 0; color: var(--muted); font-size: 1.0625rem; line-height: 1.5; }
+/* Questions fold out (details/summary): hairlines between them, a chevron that turns. */
+.faq { border-top: 1px solid var(--hairline); }
+.faq-item { border-bottom: 1px solid var(--hairline); }
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '';
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: translateY(-3px) rotate(45deg);
+  transition: transform .2s var(--ease);
+}
+.faq-item[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.faq-item summary:hover h3 { color: var(--accent); }
+.faq-item summary:focus-visible { border-radius: 6px; }
+.faq-item h3 { font-size: 1.125rem; letter-spacing: -0.012em; margin: 0; transition: color .2s var(--ease); }
+.faq-item p { margin: 0; padding: 0 0 20px; color: var(--muted); font-size: 1.0625rem; line-height: 1.5; }
 
 .hero-note { font-size: 0.9375rem; color: var(--muted); margin: 16px 0 0; }
 
