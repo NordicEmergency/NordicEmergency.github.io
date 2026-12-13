@@ -7,12 +7,20 @@
 // the text without running JavaScript; main.js only adds behaviour. No dependencies: node tools/build.mjs
 // The privacy and terms pages are still rendered in the browser (privacy.js, terms.js) and stay noindex.
 
+import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DOCS = path.join(ROOT, 'docs')
+
+// A short hash of an asset's contents as ?v=, so a browser fetches it again
+// as soon as it changes instead of keeping its cached copy.
+const asset = (rel) => {
+  const hash = crypto.createHash('sha256').update(fs.readFileSync(path.join(DOCS, rel))).digest('hex').slice(0, 8)
+  return `/${rel}?v=${hash}`
+}
 const read = (p) => JSON.parse(fs.readFileSync(path.join(DOCS, p), 'utf8'))
 
 const config = read('locales/config.json')
@@ -134,7 +142,7 @@ ${alternates}
 <meta property="og:image" content="${esc(image)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/icons/badge.png">
-<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="stylesheet" href="${asset('assets/css/styles.css')}">
 <script>
 ${langScript(lang, page)}
 </script>
@@ -215,8 +223,8 @@ ${main}
 
 ${footer(lang, dict)}
 
-<script src="/assets/js/common.js"></script>
-<script src="/assets/js/main.js"></script>
+<script src="${asset('assets/js/common.js')}"></script>
+<script src="${asset('assets/js/main.js')}"></script>
 ${scripts.map((src) => `<script src="${src}"></script>\n`).join('')}</body>
 </html>
 `
