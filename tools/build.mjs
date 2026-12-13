@@ -463,7 +463,8 @@ function visavisPage(lang) {
     .map((s, i) => `<div class="card"><span class="step-number">${esc(v.how.step_label)} ${i + 1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`)
     .join('')
   const features = v.features.items.map((f) => `<div class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join('')
-  const faq = v.faq.items.map((f) => `<div class="faq-item"><h3>${esc(f.q)}</h3><p>${esc(f.a)}</p></div>`).join('')
+  // Each answer folds out under its question; closed, it is still in the HTML for search engines.
+  const faq = v.faq.items.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join('')
   const main = `
   <section class="hero">
     <div class="container hero-grid hero-grid--text">
