@@ -7,7 +7,7 @@ Static site on GitHub Pages, content-driven via JSON. Every page exists once per
 **Live:** https://nordicemergency.dk
 
 ## Sections
-- Solutions — the three platforms: disaster & emergency response (VR), first aid & CPR (VR) and vis-à-vis – difficult conversations (AI, beta)
+- Solutions — the three platforms: disaster & emergency response (VR), first aid & CPR (VR) and vis-à-vis – difficult conversations (AI)
 - Academy — training to become a gamemaster/CPR instructor
 - Labs — internal R&D environment
 - Team — core team and board
@@ -20,9 +20,11 @@ Static site on GitHub Pages, content-driven via JSON. Every page exists once per
 |---|---|---|
 | Front page | `/` | `/en/`, `/de/`, `/no/`, `/sv/` |
 | vis-à-vis | `/vis-a-vis/` | `/en/vis-a-vis/`, … |
+| NES Online (VR, emergency response) | `/nes-online/` | `/en/nes-online/`, … |
+| NES First Aid & CPR (VR) | `/nes-hlr/` | `/en/nes-hlr/`, … |
 | System status | `/status/` | `/en/status/`, … |
 
-Each page has its own title, description, canonical, hreflang alternates, Open Graph tags and JSON-LD (Organization; on vis-à-vis also SoftwareApplication and FAQPage). `sitemap.xml` and `robots.txt` are generated too. Old `?lang=xx` links and a flag chosen on an earlier visit send the visitor to that language's page; search engines keep no choice, so they stay on the page they asked for.
+Each page has its own title, description, canonical, hreflang alternates, Open Graph tags and JSON-LD (Organization; on the product pages also SoftwareApplication and FAQPage). `sitemap.xml` and `robots.txt` are generated too. Old `?lang=xx` links and a flag chosen on an earlier visit send the visitor to that language's page; search engines keep no choice, so they stay on the page they asked for.
 
 ## Structure
 ```
@@ -70,12 +72,12 @@ All text lives in `docs/locales/*.json` — no text is hardcoded in the generato
 node tools/build.mjs
 ```
 
-and commit the generated pages with it; CI fails a pull request whose pages are out of date. The same goes for `docs/assets/css/styles.css` and `docs/assets/js/{common,main}.js`: the pages link them with a hash of their contents (`?v=…`), so browsers fetch a changed file at once. The vis-à-vis page's texts are `visavis` in each locale, and each page's title and description are `meta` (front page) and `visavis.meta_title` / `visavis.meta_description`. A card `link` that starts with `/` is a page on this site and gets the language's prefix. Team, articles and customers are edited in their respective JSON files under `docs/data/`. A customer with `logo` set is shown as its logo on a light tile (also in dark mode, since logos are drawn for light backgrounds), with the name as alt text and tooltip; without `logo` the name is shown as text.
+and commit the generated pages with it; CI fails a pull request whose pages are out of date. The same goes for `docs/assets/css/styles.css` and `docs/assets/js/{common,main}.js`: the pages link them with a hash of their contents (`?v=…`), so browsers fetch a changed file at once. The vis-à-vis page's texts are `visavis` in each locale (`badge` and `badge_text` are the banner at the top; leave `badge` empty to remove it), the VR products' are `products.nesonline` and `products.hlr`, and each page's title and description are `meta` (front page) and `visavis.meta_title` / `visavis.meta_description` (and the same under `products`). A card `link` that starts with `/` is a page on this site and gets the language's prefix. Team, articles and customers are edited in their respective JSON files under `docs/data/`. A customer with `logo` set is shown as its logo on a light tile (also in dark mode, since logos are drawn for light backgrounds), with the name as alt text and tooltip; without `logo` the name is shown as text.
 
 Solution cards are `solutions.items` in each locale file, in the order shown. Besides `title`, `description`, `highlights` and `icon` (`speaking`, `heartbeat` or `video`), a card can have:
-- `badge` — a small pill after the title, e.g. "Beta"
+- `badge` — a small pill after the title, e.g. "Now released"
 - `brochure` — a PDF under `assets/files/`, shown as a download link
-- `link` and `link_label` — an external link instead of a brochure
+- `link` and `link_label` — a link, shown before the brochure if the card has both
 - `visibility: "hidden"` — keeps the card out of the page (also works for team members and customers)
 
 Keep the cards alike: a three-sentence description (what it is, how it runs, what it focuses on) and four short highlights.

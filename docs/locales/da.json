@@ -32,7 +32,9 @@
           "Gentagelig træning uden risiko eller logistik"
         ],
         "icon": "speaking",
-        "brochure": "assets/files/NES_Online_brochure.pdf"
+        "brochure": "assets/files/NES_Online_brochure.pdf",
+        "link": "/nes-online/",
+        "link_label": "Læs mere om NES Online"
       },
       {
         "title": "Førstehjælp & HLR",
@@ -44,11 +46,13 @@
           "Træn når det passer – uden logistik"
         ],
         "icon": "heartbeat",
-        "brochure": "assets/files/NES_HLR_brochure.pdf"
+        "brochure": "assets/files/NES_HLR_brochure.pdf",
+        "link": "/nes-hlr/",
+        "link_label": "Læs mere om NES Førstehjælp & HLR"
       },
       {
         "title": "vis-à-vis – svære samtaler",
-        "badge": "Beta",
+        "badge": "Nu lanceret",
         "description": "En AI-simulation af svære samtaler, hvor du taler ansigt til ansigt med en bekymret patient, en pårørende i chok eller en borger i krise. Samtalen foregår som live videoopkald eller telefonsamtale og evalueres bagefter mod casens faglige kriterier. I fokus er konkret feedback og fokuspunkter til næste samtale.",
         "highlights": [
           "Video- eller telefonsamtale med en AI-karakter",
@@ -296,7 +300,8 @@
   "visavis": {
     "meta_title": "vis-à-vis – træn svære samtaler med en AI-karakter | Nordic Emergency Solutions",
     "meta_description": "Øv den svære samtale med en realistisk patient, pårørende eller borger på video eller telefon – og få score, feedback og fokuspunkter ud fra casens faglige kriterier.",
-    "badge": "Beta",
+    "badge": "Nu lanceret",
+    "badge_text": "vis-à-vis er ude af beta og klar til brug.",
     "heading": "vis-à-vis",
     "tagline": "Træn de samtaler, der betyder noget – ansigt til ansigt med en AI-karakter.",
     "lead": "vis-à-vis er en platform til samtaletræning, hvor du øver den svære samtale med en realistisk person på video eller telefon: en bekymret patient, en pårørende i chok eller en borger i krise. Bagefter bliver samtalen vurderet ud fra casens faglige kriterier, så du ved, hvad der gik godt, og hvad du skal arbejde med næste gang.",
@@ -423,7 +428,7 @@
         },
         {
           "q": "Hvordan kommer vi i gang?",
-          "a": "Skriv til os, så viser vi platformen og taler om, hvilke samtaler I vil træne. vis-à-vis er i beta, og vi hjælper gerne med de første cases."
+          "a": "Skriv til os, så viser vi platformen og taler om, hvilke samtaler I vil træne. Vi hjælper gerne med de første cases."
         }
       ]
     },
@@ -431,6 +436,298 @@
       "heading": "Vil I prøve vis-à-vis?",
       "text": "Skriv til os, så viser vi platformen og svarer på spørgsmål om alt fra cases og pris til implementering hos jer.",
       "button": "Kontakt os"
+    }
+  },
+  "products": {
+    "nesonline": {
+      "name": "NES Online",
+      "meta_title": "NES Online – VR-beredskabstræning på tværs af politi, brand og sundhed",
+      "meta_description": "Træn store hændelser i VR: politi, brand, sundhed og ledelse i det samme scenarie, samtidig. Fuldskala fra én deltager, med optagelse og debriefing i VR.",
+      "heading": "VR-træning til beredskabet",
+      "tagline": "Politi, brand, sundhed og ledelse træner den samme hændelse, samtidig – hver fra sin egen rolle.",
+      "lead": "NES Online er en multiuser-platform til VR-træning af store hændelser som masseskade, terror og større ulykker. Deltagerne kan være i hver sit rum, by eller land, og resten af scenariet er computerstyret. Derfor kan I øve kommunikation, ledelse og overlevering igen og igen uden øvelsesplads og figuranter.",
+      "facts": {
+        "heading": "Kort fortalt",
+        "items": [
+          {
+            "label": "Deltagere",
+            "value": "Fra én deltager. Én simulatoroperatør styrer op til fire."
+          },
+          {
+            "label": "Udstyr",
+            "value": "Et VR-headset pr. deltager og en almindelig PC til operatøren. Appen kører direkte på headsettet."
+          },
+          {
+            "label": "Plads",
+            "value": "3 × 3 meter fri gulvplads pr. deltager."
+          },
+          {
+            "label": "Miljø",
+            "value": "En skole genskabt 1:1 i 3D. Flere miljøer er under udvikling."
+          },
+          {
+            "label": "Drift",
+            "value": "Cloud i EU, på jeres egen server eller lokalt på headsettet."
+          },
+          {
+            "label": "Pris",
+            "value": "Skriv til os, så får I et tilbud ud fra jeres behov."
+          }
+        ]
+      },
+      "how": {
+        "heading": "Sådan foregår det",
+        "intro": "En simulatoroperatør (gamemaster) styrer øvelsen fra en PC, mens en instruktør leder træningen inde i VR.",
+        "steps": [
+          {
+            "title": "Byg scenariet",
+            "text": "Operatøren vælger miljø, placerer tilskadekomne og civile og opretter radiokanaler."
+          },
+          {
+            "title": "Brief i VR",
+            "text": "Instruktøren samler holdet i den virtuelle verden. Holdet går stedet igennem og lægger en plan."
+          },
+          {
+            "title": "Kør øvelsen",
+            "text": "Operatøren flytter tilskadekomne, taler for dem og øger presset, hvis det går for let."
+          },
+          {
+            "title": "Debrief i VR",
+            "text": "Øvelsen er optaget fra alle vinkler, så deltagerne kan gense sig selv og hinanden."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Til hvem",
+        "text": "NES Online er til politi, brand og redning, ambulancetjeneste og andet sundhedspersonale samt de indsatsledere og stabe, der skal koordinere dem. Vagtcentral, AMK eller stab kan deltage over radio fra en PC uden headset."
+      },
+      "features": {
+        "heading": "Det kan I træne",
+        "intro": "Platformen understøtter fem niveauer, fra den enkelte til hele beredskabsplanen. De kan kombineres i det samme scenarie.",
+        "items": [
+          {
+            "title": "Den enkelte",
+            "text": "Personlige kompetencer, radiokommunikation og rolleforståelse i et fuldskala-scenarie."
+          },
+          {
+            "title": "Internt i værnet",
+            "text": "Politiet træner fx bygningsrensning, og sundhed træner triage og masseskade sammen med kolleger."
+          },
+          {
+            "title": "På tværs af værn",
+            "text": "Politi, brand og sundhed løser den samme hændelse sammen, dér hvor koordineringen oftest svigter."
+          },
+          {
+            "title": "Ledelse og koordination",
+            "text": "Indsatsledere træner deres rigtige rolle og kommandovej, uden at der skal en stor øvelse til for at træne én leder."
+          },
+          {
+            "title": "Beredskabsplanen",
+            "text": "Afprøv planen og ændringer i den virtuelt, før de skal holde i virkeligheden."
+          },
+          {
+            "title": "Radiodisciplin",
+            "text": "Al kommunikation går over simulerede radioer, der ligner og virker som deltagernes egne. Operatøren kan lytte med på alle kanaler."
+          },
+          {
+            "title": "Behandling under tidspres",
+            "text": "De tilskadekomne har egne skader, puls, respiration og adfærd. Forbinding, tourniquet og smertestillende tager samme tid som i virkeligheden."
+          },
+          {
+            "title": "Evaluering på data",
+            "text": "Positioner, behandlinger, triagebeslutninger og radiotrafik gemmes, så I kan se, om en fejl skyldes mennesker eller planen."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "I brug i dag",
+        "text": "NES Online er brugt til tværfaglig træning med ambulance, politi og brand & redning i Esbjerg, til uddannelse af sundhedspersonale i Nuuk og i et akademimodul hos DAPUC – Dansk Præhospital Uddannelsescenter."
+      },
+      "security": {
+        "heading": "Sikkerhed og data",
+        "text": "I cloud-drift behandles data i EU/EØS uden overførsel til tredjelande, og Nordic Emergency Solutions er databehandler for kunden. Netværksdelen kan også køre på jeres eget net uden permanent internet, så I kan træne i lukkede netværk. Adgang styres med brugerlogin og licenser, som organisationen tildeler."
+      },
+      "faq": {
+        "heading": "Spørgsmål og svar",
+        "items": [
+          {
+            "q": "Hvad er NES Online?",
+            "a": "En platform fra Nordic Emergency Solutions til VR-træning af store hændelser. Politi, brand, sundhed og ledelse træner det samme scenarie samtidig, hver fra sin egen rolle."
+          },
+          {
+            "q": "VR eller fuldskalaøvelse?",
+            "a": "En fuldskalaøvelse kræver ugers planlægning, figuranter og en egnet lokation, og den er svær at gentage. I NES Online kan et fuldskala-scenarie køres med én deltager, gentages og gennemgås bagefter i VR. Derfor egner VR sig især til hyppig træning af kommunikation, ledelse og samarbejde."
+          },
+          {
+            "q": "Hvor mange skal vi være?",
+            "a": "Én deltager er nok, for resten af scenariet er computerstyret. Én simulatoroperatør styrer op til fire deltagere."
+          },
+          {
+            "q": "Skal vi være samme sted?",
+            "a": "Nej. I cloud-drift kan deltagerne træne sammen fra forskellige steder over almindeligt internet."
+          },
+          {
+            "q": "Hvilke scenarier findes?",
+            "a": "Platformen leveres i dag med en skole genskabt 1:1 i 3D, som bl.a. bruges til træning af skoleskyderi. Brand, tunnel- og broulykke, eksplosion og oversvømmelse er under udvikling."
+          },
+          {
+            "q": "Kan vi selv styre øvelserne?",
+            "a": "Ja. Gennem Academy uddanner vi jeres egne simulatoroperatører og instruktører, så træningen kan forankres hos jer."
+          },
+          {
+            "q": "Hvad koster VR-beredskabstræning?",
+            "a": "Skriv til os med, hvem der skal træne, og hvordan I vil køre platformen, så får I et tilbud."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Vil I se NES Online i brug?",
+        "text": "Vi viser gerne platformen og taler om, hvordan jeres egne scenarier og kommandoveje kan sættes op.",
+        "button": "Kontakt os"
+      }
+    },
+    "hlr": {
+      "name": "NES Førstehjælp & HLR",
+      "meta_title": "NES Førstehjælp & HLR – træn hjerte-lunge-redning i VR",
+      "meta_description": "Træn HLR i VR med dine egne hænder og feedback på hvert tryk. 10–20 minutter pr. gang på et Meta Quest-headset, uden PC, kabler eller controllere.",
+      "heading": "Hjerte-lunge-redning i VR",
+      "tagline": "Træn HLR med dine egne hænder – og få feedback i realtid på hvert eneste tryk.",
+      "lead": "NES Førstehjælp & HLR er en VR-app, hvor du står over for en person, der falder om, og skal redde vedkommende trin for trin. Kvaliteten af HLR falder markant allerede 3–6 måneder efter et kursus. Med korte træninger på 10–20 minutter kan færdigheden holdes ved lige i vagten, når der er ro.",
+      "facts": {
+        "heading": "Kort fortalt",
+        "items": [
+          {
+            "label": "Varighed",
+            "value": "10–20 minutter pr. træning. Tiden kan justeres."
+          },
+          {
+            "label": "Udstyr",
+            "value": "Et Meta Quest-headset. Ingen PC, kabler eller controllere."
+          },
+          {
+            "label": "Plads",
+            "value": "Lidt fri gulvplads."
+          },
+          {
+            "label": "Deltagere",
+            "value": "Alene eller sammen online, også med observatører."
+          },
+          {
+            "label": "Sprog",
+            "value": "Tale og tekst på dansk og engelsk."
+          },
+          {
+            "label": "Pris",
+            "value": "Skriv til os, så får I et tilbud ud fra jeres behov."
+          }
+        ]
+      },
+      "how": {
+        "heading": "Et hjertestop fra start til slut",
+        "intro": "Du tager headsettet på, kalibrerer hænderne i HLR-position og går i gang.",
+        "steps": [
+          {
+            "title": "Tjek bevidsthed",
+            "text": "Læg begge hænder på personen, og tal til vedkommende."
+          },
+          {
+            "title": "Ring 112",
+            "text": "Ring op. En hjerteløber sendes afsted med en hjertestarter."
+          },
+          {
+            "title": "Skab frie luftveje",
+            "text": "Træk kæben frem."
+          },
+          {
+            "title": "Tjek vejrtrækning",
+            "text": "Øret mod munden og blikket mod brystkassen i 10 sekunder."
+          },
+          {
+            "title": "Giv HLR 30:2",
+            "text": "30 kompressioner og 2 indblæsninger, igen og igen."
+          },
+          {
+            "title": "Brug hjertestarteren",
+            "text": "Placér elektroderne, følg stemmen, slip patienten, og giv stød."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Til hvem",
+        "text": "Træningen er til sundhedspersonale og til virksomheder, der vil holde medarbejdernes HLR ved lige mellem kurserne. Den kan tages på arbejdspladsen, uden at nogen skal ud af driften en halv dag."
+      },
+      "features": {
+        "heading": "Hvert tryk bliver målt",
+        "intro": "Du får hjælp undervejs og et samlet resultat bagefter.",
+        "items": [
+          {
+            "title": "Dine egne hænder",
+            "text": "Hånd-tracking følger hænderne direkte, og kalibreringen sikrer, at de er placeret korrekt på brystkassen."
+          },
+          {
+            "title": "Hjertestarter, der taler",
+            "text": "Hjertestarteren guider som en rigtig AED: »Tryk hurtigere«, »Tryk langsommere«, »God hjertemassage«."
+          },
+          {
+            "title": "Resultat efter hvert forsøg",
+            "text": "Se kadence, antal kompressioner og indblæsninger, og hvor stor en andel af hjertemassagen der var effektiv."
+          },
+          {
+            "title": "Responstider",
+            "text": "Se, hvor hurtigt der blev ringet 112, startet HLR og hentet hjertestarter."
+          },
+          {
+            "title": "Tre sværhedsgrader",
+            "text": "Vælg let, middel eller svær, og få hjælp som lyd, tekst eller hologram."
+          },
+          {
+            "title": "Nyt forsøg med ét tryk",
+            "text": "Du får en samlet score og kan straks prøve igen."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "I brug i dag",
+        "text": "Træningen er afprøvet på en intensivafdeling og solgt til private virksomheder. En overlæge på intensivafdelingen sagde bagefter: »Syv intensivsygeplejersker og jeg lærte så meget på under tre timer – midt i arbejdsgangen på en travl intensivafdeling.«"
+      },
+      "faq": {
+        "heading": "Spørgsmål og svar",
+        "items": [
+          {
+            "q": "Hvad er NES Førstehjælp & HLR?",
+            "a": "En VR-app fra Nordic Emergency Solutions, hvor du træner et hjertestop fra start til slut: bevidsthed, opkald til 112, luftveje, vejrtrækning, HLR og hjertestarter."
+          },
+          {
+            "q": "Hvilket headset skal vi bruge?",
+            "a": "Et Meta Quest-headset. Appen kører direkte på det, uden PC, kabler eller controllere."
+          },
+          {
+            "q": "Hvor lang tid tager en træning?",
+            "a": "10–20 minutter, og tiden kan justeres."
+          },
+          {
+            "q": "Hvordan måles hjertemassagen?",
+            "a": "Headsettet følger dine hænder. Bagefter ser du din gennemsnitlige kadence, antal kompressioner og indblæsninger, og hvor stor en andel af hjertemassagen der var effektiv."
+          },
+          {
+            "q": "Kan vi træne som hold?",
+            "a": "I kan træne sammen online og have observatører med. Teamtræning for tre med faste roller er under udvikling."
+          },
+          {
+            "q": "Hvilke sprog findes træningen på?",
+            "a": "Tale og tekst findes på dansk og engelsk."
+          },
+          {
+            "q": "Hvad koster VR-træning i HLR?",
+            "a": "Skriv til os med, hvor mange der skal træne, så får I et tilbud. Der findes også en prøveversion, som ikke kræver en konto."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Vil I prøve det selv?",
+        "text": "Vi kommer gerne forbi med et headset, så I kan prøve træningen på egen krop.",
+        "button": "Kontakt os"
+      }
     }
   },
   "status": {
@@ -472,7 +769,10 @@
         "name": "NES Online",
         "description": "Portal til VR-træning"
       },
-      "nesonlinelogin": { "name": "Log ind", "description": "Log ind til NES Online" },
+      "nesonlinelogin": {
+        "name": "Log ind",
+        "description": "Log ind til NES Online"
+      },
       "site": {
         "name": "nordicemergency.dk",
         "description": "Hjemmeside"

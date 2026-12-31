@@ -2,6 +2,7 @@
 // Builds the site's pages as static HTML, one copy per language, from docs/locales and docs/data:
 //   /            /en/  /de/  /no/  /sv/              the front page (Danish at the root, config.json's default)
 //   /vis-a-vis/  /en/vis-a-vis/  ...                 the vis-à-vis page
+//   /nes-online/ /nes-hlr/      ...                 the two VR products
 //   /status/     /en/status/     ...                 system status (status.js fills in the live data)
 // plus sitemap.xml (with hreflang alternates) and robots.txt. Search engines and AI assistants read
 // the text without running JavaScript; main.js only adds behaviour. No dependencies: node tools/build.mjs
@@ -33,11 +34,16 @@ const dicts = Object.fromEntries(config.languages.map((l) => [l.code, read(`loca
 const BASE = 'https://' + fs.readFileSync(path.join(DOCS, 'CNAME'), 'utf8').trim()
 const APP_URL = 'https://vis-a-vis.nordicemergency.dk'
 const HERO_IMAGE = '/assets/images/promo_004.jpg'
+// The VR product pages: texts are products.<id> in each locale, the brochure is the one on the solution card.
+const PRODUCTS = {
+  nesonline: { image: '/assets/images/promo_001.jpg', brochure: 'assets/files/NES_Online_brochure.pdf' },
+  hlr: { image: '/assets/images/hlr_001.jpg', brochure: 'assets/files/NES_HLR_brochure.pdf', operatingSystem: 'Meta Quest', inLanguage: ['da', 'en'] },
+}
 
 // Open Graph wants language_TERRITORY.
 const OG_LOCALE = { da: 'da_DK', en: 'en_GB', de: 'de_DE', no: 'nb_NO', sv: 'sv_SE' }
 
-const PAGES = { home: '', visavis: 'vis-a-vis/', status: 'status/' }
+const PAGES = { home: '', visavis: 'vis-a-vis/', nesonline: 'nes-online/', hlr: 'nes-hlr/', status: 'status/' }
 
 const esc = (s) =>
   String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -238,15 +244,17 @@ function solutionCard(lang, dict, item) {
   const iconClass = 'card-icon' + (item.icon === 'heartbeat' ? ' card-icon-heartbeat' : '')
   const icon = iconSvg ? `<span class="${iconClass}">${iconSvg}</span>` : ''
   const badge = item.badge ? `<span class="card-badge">${esc(item.badge)}</span>` : ''
-  let link = ''
-  if (item.brochure) {
-    link = `<a class="card-brochure" href="/${esc(item.brochure)}" target="_blank" rel="noopener">${DOWNLOAD_ICON}${esc(dict.solutions.brochure_label || 'PDF')}</a>`
-  } else if (item.link) {
+  const links = []
+  if (item.link) {
     const href = localLink(lang, item.link)
-    link = isExternal(href)
+    links.push(isExternal(href)
       ? `<a class="card-brochure" href="${esc(href)}" target="_blank" rel="noopener">${EXTERNAL_ICON}${esc(item.link_label || href)}</a>`
-      : `<a class="card-brochure" href="${esc(href)}">${ARROW_ICON}${esc(item.link_label || href)}</a>`
+      : `<a class="card-brochure" href="${esc(href)}">${ARROW_ICON}${esc(item.link_label || href)}</a>`)
   }
+  if (item.brochure) {
+    links.push(`<a class="card-brochure" href="/${esc(item.brochure)}" target="_blank" rel="noopener">${DOWNLOAD_ICON}${esc(dict.solutions.brochure_label || 'PDF')}</a>`)
+  }
+  const link = links.length ? `<div class="card-links">${links.join('')}</div>` : ''
   return `<div class="card"><h3>${icon}${esc(item.title)}${badge}</h3><p>${esc(item.description)}</p>${highlights}${link}</div>`
 }
 
@@ -453,23 +461,37 @@ ${contactSection(dict)}
   })
 }
 
+// ---------- Parts shared by the product pages ----------
+
+const stepCards = (how, label) =>
+  how.steps
+    .map((s, i) => `<div class="card"><span class="step-number">${esc(label)} ${i + 1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`)
+    .join('')
+const featureCards = (features) => features.items.map((f) => `<div class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join('')
+// Each answer folds out under its question; closed, it is still in the HTML for search engines.
+const faqList = (faq) => faq.items.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join('')
+const faqJsonLd = (faq, url, lang) => ({
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  url,
+  inLanguage: lang,
+  mainEntity: faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+})
+
 // ---------- vis-à-vis ----------
 
 function visavisPage(lang) {
   const dict = dicts[lang]
   const v = dict.visavis
   const contactUrl = `${pageUrl(lang, 'home')}#contact`
-  const steps = v.how.steps
-    .map((s, i) => `<div class="card"><span class="step-number">${esc(v.how.step_label)} ${i + 1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`)
-    .join('')
-  const features = v.features.items.map((f) => `<div class="card"><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p></div>`).join('')
-  // Each answer folds out under its question; closed, it is still in the HTML for search engines.
-  const faq = v.faq.items.map((f) => `<details class="faq-item"><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join('')
+  const steps = stepCards(v.how, v.how.step_label)
+  const features = featureCards(v.features)
+  const faq = faqList(v.faq)
   const main = `
   <section class="hero">
     <div class="container hero-grid hero-grid--text">
       <div class="hero-text">
-        <span class="eyebrow">${esc(v.badge)}</span>
+        ${v.badge ? `<p class="release-banner"><strong>${esc(v.badge)}</strong>${v.badge_text ? `<span>${esc(v.badge_text)}</span>` : ''}</p>` : ''}
         <h1>${esc(v.heading)}</h1>
         <p class="tagline">${esc(v.tagline)}</p>
         <p class="hero-lead">${esc(v.lead)}</p>
@@ -551,13 +573,7 @@ function visavisPage(lang) {
       featureList: v.features.items.map((f) => f.title),
       publisher: { '@id': ORG_ID },
     },
-    {
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      url,
-      inLanguage: lang,
-      mainEntity: v.faq.items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    },
+    faqJsonLd(v.faq, url, lang),
   ]
   return document_({
     lang, dict, page: 'visavis', main, jsonLd,
@@ -565,6 +581,75 @@ function visavisPage(lang) {
     description: v.meta_description,
     image: `${APP_URL}/og-image.png`,
   })
+}
+
+// ---------- VR products (NES Online, NES Førstehjælp & HLR) ----------
+
+function productPage(lang, id) {
+  const dict = dicts[lang]
+  const p = dict.products[id]
+  const { image, brochure, operatingSystem, inLanguage } = PRODUCTS[id]
+  const contactUrl = `${pageUrl(lang, 'home')}#contact`
+  const facts = p.facts.items.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')
+  // The sections alternate in shade; security is only on some products.
+  const sections = [
+    ['facts', p.facts, `<dl class="facts">${facts}</dl>`],
+    ['how', p.how, `<div class="steps${p.how.steps.length === 4 ? ' steps--pairs' : ' steps--thirds'}">${stepCards(p.how, dict.visavis.how.step_label)}</div>`],
+    ['audience', p.audience],
+    ['features', p.features, `<div class="steps steps--pairs">${featureCards(p.features)}</div>`],
+    ['experience', p.experience],
+    p.security && ['security', p.security],
+    ['faq', p.faq, `<div class="faq">${faqList(p.faq)}</div>`],
+    ['contact', p.contact, `<p><a class="pill-button" href="${contactUrl}">${esc(p.contact.button)}</a></p>`],
+  ]
+    .filter(Boolean)
+    .map(([anchor, s, body], i) => {
+      const text = s.intro || s.text
+      return `  <section id="${anchor}" class="section${i % 2 ? ' section-alt' : ''}">
+    <div class="container">
+      <h2>${esc(s.heading)}</h2>${text ? `\n      <p>${esc(text)}</p>` : ''}${body ? `\n      ${body}` : ''}
+    </div>
+  </section>`
+    })
+    .join('\n\n')
+  const main = `
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">${esc(p.name)}</span>
+        <h1>${esc(p.heading)}</h1>
+        <p class="tagline">${esc(p.tagline)}</p>
+        <p class="hero-lead">${esc(p.lead)}</p>
+        <div class="hero-actions">
+          <a class="pill-button" href="${contactUrl}">${esc(dict.visavis.cta_contact)}</a>
+          <a class="pill-button secondary" href="/${brochure}" target="_blank" rel="noopener">${esc(dict.solutions.brochure_label)}</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="${image}" alt="">
+    </div>
+  </section>
+
+${sections}
+`
+  const url = BASE + pageUrl(lang, id)
+  const jsonLd = [
+    organization(),
+    {
+      '@type': 'SoftwareApplication',
+      '@id': `${BASE}/${PAGES[id]}#software`,
+      name: p.name,
+      url,
+      description: p.meta_description,
+      image: BASE + image,
+      applicationCategory: 'EducationalApplication',
+      operatingSystem,
+      inLanguage,
+      featureList: p.features.items.map((f) => f.title),
+      publisher: { '@id': ORG_ID },
+    },
+    faqJsonLd(p.faq, url, lang),
+  ]
+  return document_({ lang, dict, page: id, main, jsonLd, title: p.meta_title, description: p.meta_description, image: BASE + image })
 }
 
 // ---------- Status ----------
@@ -658,6 +743,7 @@ function write(rel, content) {
 for (const { code } of config.languages) {
   write(path.join(pageUrl(code, 'home'), 'index.html'), homePage(code))
   write(path.join(pageUrl(code, 'visavis'), 'index.html'), visavisPage(code))
+  for (const id of Object.keys(PRODUCTS)) write(path.join(pageUrl(code, id), 'index.html'), productPage(code, id))
   write(path.join(pageUrl(code, 'status'), 'index.html'), statusPage(code))
 }
 
