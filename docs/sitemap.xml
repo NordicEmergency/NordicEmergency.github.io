@@ -81,6 +81,86 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/vis-a-vis/"/>
   </url>
   <url>
+    <loc>https://nordicemergency.dk/nes-online/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-online/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/en/nes-online/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-online/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/de/nes-online/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-online/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/no/nes-online/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-online/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/sv/nes-online/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-online/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-online/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/nes-hlr/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-hlr/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/en/nes-hlr/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-hlr/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/de/nes-hlr/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-hlr/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/no/nes-hlr/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-hlr/"/>
+  </url>
+  <url>
+    <loc>https://nordicemergency.dk/sv/nes-hlr/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://nordicemergency.dk/de/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://nordicemergency.dk/no/nes-hlr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://nordicemergency.dk/sv/nes-hlr/"/>
+  </url>
+  <url>
     <loc>https://nordicemergency.dk/status/</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://nordicemergency.dk/status/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nordicemergency.dk/en/status/"/>

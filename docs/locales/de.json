@@ -32,7 +32,9 @@
           "Wiederholbares Training ohne Risiko oder Logistik"
         ],
         "icon": "speaking",
-        "brochure": "assets/files/NES_Online_brochure.pdf"
+        "brochure": "assets/files/NES_Online_brochure.pdf",
+        "link": "/nes-online/",
+        "link_label": "Mehr über NES Online"
       },
       {
         "title": "Erste Hilfe & Wiederbelebung",
@@ -44,11 +46,13 @@
           "Trainieren, wann es passt – ohne Logistik"
         ],
         "icon": "heartbeat",
-        "brochure": "assets/files/NES_HLR_brochure.pdf"
+        "brochure": "assets/files/NES_HLR_brochure.pdf",
+        "link": "/nes-hlr/",
+        "link_label": "Mehr über NES Erste Hilfe & Wiederbelebung"
       },
       {
         "title": "vis-à-vis – schwierige Gespräche",
-        "badge": "Beta",
+        "badge": "Jetzt verfügbar",
         "description": "Eine KI-Simulation schwieriger Gespräche, in der Sie von Angesicht zu Angesicht mit einem besorgten Patienten, einem Angehörigen unter Schock oder einem Menschen in einer Krise sprechen. Das Gespräch findet als Live-Videoanruf oder Telefonat statt und wird anschließend anhand der fachlichen Kriterien des Falls bewertet. Im Fokus stehen konkretes Feedback und Ansatzpunkte für das nächste Gespräch.",
         "highlights": [
           "Video- oder Telefongespräch mit einer KI-Figur",
@@ -296,7 +300,8 @@
   "visavis": {
     "meta_title": "vis-à-vis – schwierige Gespräche mit einer KI-Figur trainieren | Nordic Emergency Solutions",
     "meta_description": "Üben Sie das schwierige Gespräch mit einem realistischen Patienten, Angehörigen oder Bürger per Video oder Telefon – und erhalten Sie Punktzahl, Feedback und Ansatzpunkte anhand der fachlichen Kriterien des Falls.",
-    "badge": "Beta",
+    "badge": "Jetzt verfügbar",
+    "badge_text": "vis-à-vis hat die Beta-Phase verlassen und ist einsatzbereit.",
     "heading": "vis-à-vis",
     "tagline": "Trainieren Sie die Gespräche, auf die es ankommt – von Angesicht zu Angesicht mit einer KI-Figur.",
     "lead": "vis-à-vis ist eine Plattform für Gesprächstraining, auf der Sie das schwierige Gespräch mit einer realistischen Person per Video oder Telefon üben: mit einem besorgten Patienten, einem Angehörigen unter Schock oder einem Menschen in einer Krise. Anschließend wird das Gespräch anhand der fachlichen Kriterien des Falls bewertet, sodass Sie wissen, was gut lief und woran Sie beim nächsten Mal arbeiten sollten.",
@@ -423,7 +428,7 @@
         },
         {
           "q": "Wie fangen wir an?",
-          "a": "Schreiben Sie uns, dann zeigen wir Ihnen die Plattform und sprechen darüber, welche Gespräche Sie trainieren möchten. vis-à-vis ist in der Beta-Phase, und wir helfen gerne bei den ersten Fällen."
+          "a": "Schreiben Sie uns, dann zeigen wir Ihnen die Plattform und sprechen darüber, welche Gespräche Sie trainieren möchten. Wir helfen gerne bei den ersten Fällen."
         }
       ]
     },
@@ -431,6 +436,298 @@
       "heading": "Möchten Sie vis-à-vis ausprobieren?",
       "text": "Schreiben Sie uns, dann zeigen wir Ihnen die Plattform und beantworten Fragen zu Fällen, Preisen und Implementierung bei Ihnen.",
       "button": "Kontakt aufnehmen"
+    }
+  },
+  "products": {
+    "nesonline": {
+      "name": "NES Online",
+      "meta_title": "NES Online – VR-Einsatztraining für Polizei, Feuerwehr und Rettungsdienst",
+      "meta_description": "Großlagen in VR trainieren: Polizei, Feuerwehr, Rettungsdienst und Führung gleichzeitig im selben Szenario. Ab einer Person, mit Aufzeichnung und Nachbesprechung in VR.",
+      "heading": "VR-Training für Einsatzkräfte",
+      "tagline": "Polizei, Feuerwehr, Rettungsdienst und Führung trainieren gleichzeitig dieselbe Lage – jeder in seiner eigenen Rolle.",
+      "lead": "NES Online ist eine Multiuser-Plattform für das VR-Training von Großlagen wie Massenanfall von Verletzten, Terror und schweren Unfällen. Die Teilnehmer können in verschiedenen Räumen, Städten oder Ländern sein, der Rest des Szenarios ist computergesteuert. So üben Sie Kommunikation, Führung und Übergabe immer wieder, ohne Übungsgelände und Statisten.",
+      "facts": {
+        "heading": "Auf einen Blick",
+        "items": [
+          {
+            "label": "Teilnehmer",
+            "value": "Ab einer Person. Ein Simulatoroperator betreut bis zu vier."
+          },
+          {
+            "label": "Ausrüstung",
+            "value": "Ein VR-Headset pro Teilnehmer und ein gewöhnlicher PC für den Operator. Die App läuft direkt auf dem Headset."
+          },
+          {
+            "label": "Platz",
+            "value": "3 × 3 Meter freie Bodenfläche pro Teilnehmer."
+          },
+          {
+            "label": "Umgebung",
+            "value": "Eine 1:1 in 3D nachgebaute Schule. Weitere Umgebungen sind in Entwicklung."
+          },
+          {
+            "label": "Betrieb",
+            "value": "Cloud in der EU, auf Ihrem eigenen Server oder lokal auf dem Headset."
+          },
+          {
+            "label": "Preis",
+            "value": "Schreiben Sie uns für ein Angebot nach Ihrem Bedarf."
+          }
+        ]
+      },
+      "how": {
+        "heading": "So funktioniert es",
+        "intro": "Ein Simulatoroperator (Gamemaster) steuert die Übung vom PC aus, während ein Ausbilder das Training in VR leitet.",
+        "steps": [
+          {
+            "title": "Szenario aufbauen",
+            "text": "Der Operator wählt die Umgebung, platziert Verletzte und Zivilpersonen und richtet Funkkanäle ein."
+          },
+          {
+            "title": "Briefing in VR",
+            "text": "Der Ausbilder versammelt das Team in der virtuellen Welt. Das Team geht den Ort durch und macht einen Plan."
+          },
+          {
+            "title": "Übung durchführen",
+            "text": "Der Operator bewegt Verletzte, spricht für sie und erhöht den Druck, wenn es zu leicht läuft."
+          },
+          {
+            "title": "Nachbesprechung in VR",
+            "text": "Die Übung wird aus allen Blickwinkeln aufgezeichnet, sodass die Teilnehmer sich selbst und einander sehen können."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Für wen",
+        "text": "NES Online richtet sich an Polizei, Feuerwehr, Rettungsdienst und weiteres Gesundheitspersonal sowie an die Einsatzleiter und Stäbe, die sie koordinieren. Leitstelle und Stab können per Funk vom PC aus teilnehmen, ohne Headset."
+      },
+      "features": {
+        "heading": "Das können Sie trainieren",
+        "intro": "Die Plattform unterstützt fünf Ebenen, von der einzelnen Person bis zum gesamten Einsatzplan. Sie lassen sich im selben Szenario kombinieren.",
+        "items": [
+          {
+            "title": "Die einzelne Person",
+            "text": "Persönliche Fähigkeiten, Funkkommunikation und Rollenverständnis in einem Szenario in voller Größe."
+          },
+          {
+            "title": "Innerhalb einer Organisation",
+            "text": "Die Polizei übt zum Beispiel das Durchsuchen von Gebäuden, der Rettungsdienst Triage und Massenanfall mit Kollegen."
+          },
+          {
+            "title": "Organisationsübergreifend",
+            "text": "Polizei, Feuerwehr und Rettungsdienst bewältigen dieselbe Lage gemeinsam, dort, wo die Koordination am häufigsten versagt."
+          },
+          {
+            "title": "Führung und Koordination",
+            "text": "Einsatzleiter trainieren ihre echte Rolle und ihren Befehlsweg, ohne dass für eine Führungskraft eine Großübung nötig ist."
+          },
+          {
+            "title": "Der Einsatzplan",
+            "text": "Testen Sie den Plan und Änderungen daran virtuell, bevor sie in der Realität standhalten müssen."
+          },
+          {
+            "title": "Funkdisziplin",
+            "text": "Die gesamte Kommunikation läuft über simulierte Funkgeräte, die wie die eigenen aussehen und funktionieren. Der Operator kann auf allen Kanälen mithören."
+          },
+          {
+            "title": "Behandlung unter Zeitdruck",
+            "text": "Verletzte haben eigene Verletzungen, Puls, Atmung und Verhalten. Verband, Tourniquet und Schmerzmittel dauern so lange wie in Wirklichkeit."
+          },
+          {
+            "title": "Auswertung anhand von Daten",
+            "text": "Positionen, Behandlungen, Triage-Entscheidungen und Funkverkehr werden gespeichert. So sehen Sie, ob ein Fehler am Menschen oder am Plan liegt."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "Heute im Einsatz",
+        "text": "NES Online wurde für das gemeinsame Training von Rettungsdienst, Polizei und Feuerwehr in Esbjerg (Dänemark), für die Ausbildung von Gesundheitspersonal in Nuuk (Grönland) und in einem Akademiemodul bei DAPUC, dem dänischen präklinischen Ausbildungszentrum, genutzt."
+      },
+      "security": {
+        "heading": "Sicherheit und Daten",
+        "text": "Im Cloud-Betrieb werden Daten in der EU/im EWR ohne Übermittlung in Drittländer verarbeitet, und Nordic Emergency Solutions ist Auftragsverarbeiter des Kunden. Der Netzwerkteil kann auch in Ihrem eigenen Netz ohne dauerhafte Internetverbindung laufen, sodass Sie in geschlossenen Netzen trainieren können. Der Zugang wird über Benutzeranmeldung und von der Organisation zugewiesene Lizenzen gesteuert."
+      },
+      "faq": {
+        "heading": "Fragen und Antworten",
+        "items": [
+          {
+            "q": "Was ist NES Online?",
+            "a": "Eine Plattform von Nordic Emergency Solutions für das VR-Training von Großlagen. Polizei, Feuerwehr, Rettungsdienst und Führung trainieren gleichzeitig dasselbe Szenario, jeder in seiner eigenen Rolle."
+          },
+          {
+            "q": "VR oder Vollübung?",
+            "a": "Eine Vollübung erfordert wochenlange Planung, Statisten und einen geeigneten Ort und lässt sich schwer wiederholen. In NES Online kann ein Szenario in voller Größe mit einer Person durchgeführt, wiederholt und danach in VR besprochen werden. Deshalb eignet sich VR besonders für häufiges Training von Kommunikation, Führung und Zusammenarbeit."
+          },
+          {
+            "q": "Wie viele Personen brauchen wir?",
+            "a": "Eine Person genügt, denn der Rest des Szenarios ist computergesteuert. Ein Simulatoroperator betreut bis zu vier Teilnehmer."
+          },
+          {
+            "q": "Müssen wir am selben Ort sein?",
+            "a": "Nein. Im Cloud-Betrieb können die Teilnehmer von verschiedenen Orten über eine gewöhnliche Internetverbindung gemeinsam trainieren."
+          },
+          {
+            "q": "Welche Szenarien gibt es?",
+            "a": "Die Plattform wird heute mit einer 1:1 in 3D nachgebauten Schule geliefert, die unter anderem für das Training von Amoklagen genutzt wird. Brände, Tunnel- und Brückenunfälle, Explosionen und Überschwemmungen sind in Entwicklung."
+          },
+          {
+            "q": "Können wir die Übungen selbst leiten?",
+            "a": "Ja. In der Academy bilden wir Ihre eigenen Simulatoroperatoren und Ausbilder aus, damit das Training bei Ihnen verankert wird."
+          },
+          {
+            "q": "Was kostet VR-Einsatztraining?",
+            "a": "Schreiben Sie uns, wer trainieren soll und wie Sie die Plattform betreiben möchten, dann erhalten Sie ein Angebot."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Möchten Sie NES Online im Einsatz sehen?",
+        "text": "Wir zeigen Ihnen gerne die Plattform und besprechen, wie Ihre eigenen Szenarien und Befehlswege eingerichtet werden können.",
+        "button": "Kontakt aufnehmen"
+      }
+    },
+    "hlr": {
+      "name": "NES Erste Hilfe & Wiederbelebung",
+      "meta_title": "NES Erste Hilfe & Wiederbelebung – Reanimation in VR trainieren",
+      "meta_description": "Wiederbelebung in VR mit den eigenen Händen und Feedback zu jedem Druck. 10–20 Minuten pro Training auf einem Meta-Quest-Headset, ohne PC, Kabel oder Controller.",
+      "heading": "Wiederbelebung in VR trainieren",
+      "tagline": "Trainieren Sie mit Ihren eigenen Händen – und erhalten Sie in Echtzeit Feedback zu jedem einzelnen Druck.",
+      "lead": "NES Erste Hilfe & Wiederbelebung ist eine VR-App, in der vor Ihnen eine Person zusammenbricht, die Sie Schritt für Schritt retten müssen. Die Qualität der Wiederbelebung lässt schon 3–6 Monate nach einem Kurs deutlich nach. Mit kurzen Trainings von 10–20 Minuten bleibt die Fähigkeit erhalten, auch während des Dienstes, wenn es ruhig ist.",
+      "facts": {
+        "heading": "Auf einen Blick",
+        "items": [
+          {
+            "label": "Dauer",
+            "value": "10–20 Minuten pro Training. Die Zeit ist einstellbar."
+          },
+          {
+            "label": "Ausrüstung",
+            "value": "Ein Meta-Quest-Headset. Kein PC, keine Kabel, keine Controller."
+          },
+          {
+            "label": "Platz",
+            "value": "Etwas freie Bodenfläche."
+          },
+          {
+            "label": "Teilnehmer",
+            "value": "Allein oder gemeinsam online, auch mit Beobachtern."
+          },
+          {
+            "label": "Sprachen",
+            "value": "Sprache und Text auf Dänisch und Englisch."
+          },
+          {
+            "label": "Preis",
+            "value": "Schreiben Sie uns für ein Angebot nach Ihrem Bedarf."
+          }
+        ]
+      },
+      "how": {
+        "heading": "Ein Herzstillstand von Anfang bis Ende",
+        "intro": "Headset aufsetzen, Hände in der Druckposition kalibrieren und loslegen.",
+        "steps": [
+          {
+            "title": "Bewusstsein prüfen",
+            "text": "Legen Sie beide Hände auf die Person und sprechen Sie sie an."
+          },
+          {
+            "title": "112 anrufen",
+            "text": "Setzen Sie den Notruf ab. Ein Ersthelfer wird mit einem Defibrillator losgeschickt."
+          },
+          {
+            "title": "Atemwege freimachen",
+            "text": "Ziehen Sie den Kiefer nach vorn."
+          },
+          {
+            "title": "Atmung prüfen",
+            "text": "Das Ohr am Mund und der Blick auf den Brustkorb, 10 Sekunden lang."
+          },
+          {
+            "title": "Wiederbelebung 30:2",
+            "text": "30 Kompressionen und 2 Beatmungen, immer wieder."
+          },
+          {
+            "title": "Defibrillator einsetzen",
+            "text": "Elektroden anbringen, der Stimme folgen, Abstand halten und den Schock auslösen."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Für wen",
+        "text": "Das Training richtet sich an Gesundheitspersonal und an Unternehmen, die die Wiederbelebungskenntnisse ihrer Mitarbeitenden zwischen den Kursen erhalten möchten. Es findet am Arbeitsplatz statt, ohne dass jemand einen halben Tag ausfällt."
+      },
+      "features": {
+        "heading": "Jeder Druck wird gemessen",
+        "intro": "Sie erhalten Hilfe während des Trainings und danach ein Gesamtergebnis.",
+        "items": [
+          {
+            "title": "Ihre eigenen Hände",
+            "text": "Das Handtracking folgt Ihren Händen direkt, und die Kalibrierung sorgt dafür, dass sie richtig auf dem Brustkorb liegen."
+          },
+          {
+            "title": "Ein Defibrillator, der spricht",
+            "text": "Der Defibrillator leitet Sie an wie ein echter AED: „Schneller drücken“, „Langsamer drücken“, „Gute Herzdruckmassage“."
+          },
+          {
+            "title": "Ergebnis nach jedem Versuch",
+            "text": "Sie sehen die Frequenz, die Zahl der Kompressionen und Beatmungen und welcher Anteil der Herzdruckmassage wirksam war."
+          },
+          {
+            "title": "Reaktionszeiten",
+            "text": "Sie sehen, wie schnell die 112 angerufen, die Wiederbelebung begonnen und der Defibrillator geholt wurde."
+          },
+          {
+            "title": "Drei Schwierigkeitsgrade",
+            "text": "Wählen Sie leicht, mittel oder schwer und lassen Sie sich per Ton, Text oder Hologramm helfen."
+          },
+          {
+            "title": "Neuer Versuch mit einem Tippen",
+            "text": "Sie erhalten eine Gesamtpunktzahl und können sofort erneut starten."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "Heute im Einsatz",
+        "text": "Das Training wurde auf einer Intensivstation erprobt und an private Unternehmen verkauft. Aus der Oberarztebene der Station hieß es danach: „Sieben Intensivpflegekräfte und ich haben in unter drei Stunden so viel gelernt – mitten im Arbeitsablauf einer vollen Intensivstation.“ (Aus dem Dänischen übersetzt.)"
+      },
+      "faq": {
+        "heading": "Fragen und Antworten",
+        "items": [
+          {
+            "q": "Was ist NES Erste Hilfe & Wiederbelebung?",
+            "a": "Eine VR-App von Nordic Emergency Solutions, in der Sie einen Herzstillstand von Anfang bis Ende trainieren: Bewusstsein, Notruf 112, Atemwege, Atmung, Wiederbelebung und Defibrillator."
+          },
+          {
+            "q": "Welches Headset brauchen wir?",
+            "a": "Ein Meta-Quest-Headset. Die App läuft direkt darauf, ohne PC, Kabel oder Controller."
+          },
+          {
+            "q": "Wie lange dauert ein Training?",
+            "a": "10–20 Minuten, und die Zeit ist einstellbar."
+          },
+          {
+            "q": "Wie wird die Herzdruckmassage gemessen?",
+            "a": "Das Headset verfolgt Ihre Hände. Danach sehen Sie Ihre durchschnittliche Frequenz, die Zahl der Kompressionen und Beatmungen und welcher Anteil der Herzdruckmassage wirksam war."
+          },
+          {
+            "q": "Können wir als Team trainieren?",
+            "a": "Sie können gemeinsam online trainieren, auch mit Beobachtern. Ein Teamtraining für drei mit festen Rollen ist in Entwicklung."
+          },
+          {
+            "q": "In welchen Sprachen gibt es das Training?",
+            "a": "Sprache und Text gibt es auf Dänisch und Englisch."
+          },
+          {
+            "q": "Was kostet Wiederbelebungstraining in VR?",
+            "a": "Schreiben Sie uns, wie viele Personen trainieren sollen, dann erhalten Sie ein Angebot. Es gibt auch eine Testversion, für die kein Konto nötig ist."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Möchten Sie es selbst ausprobieren?",
+        "text": "Schreiben Sie uns, dann vereinbaren wir, wie Sie das Training selbst ausprobieren können.",
+        "button": "Kontakt aufnehmen"
+      }
     }
   },
   "status": {
@@ -472,7 +769,10 @@
         "name": "NES Online",
         "description": "Portal für VR-Training"
       },
-      "nesonlinelogin": { "name": "Anmeldung", "description": "Anmeldung für NES Online" },
+      "nesonlinelogin": {
+        "name": "Anmeldung",
+        "description": "Anmeldung für NES Online"
+      },
       "site": {
         "name": "nordicemergency.dk",
         "description": "Website"

@@ -32,7 +32,9 @@
           "Repeatable training without risk or logistics"
         ],
         "icon": "speaking",
-        "brochure": "assets/files/NES_Online_brochure.pdf"
+        "brochure": "assets/files/NES_Online_brochure.pdf",
+        "link": "/nes-online/",
+        "link_label": "Read more about NES Online"
       },
       {
         "title": "First Aid & CPR Training",
@@ -44,11 +46,13 @@
           "Train whenever it suits you — no logistics"
         ],
         "icon": "heartbeat",
-        "brochure": "assets/files/NES_HLR_brochure.pdf"
+        "brochure": "assets/files/NES_HLR_brochure.pdf",
+        "link": "/nes-hlr/",
+        "link_label": "Read more about NES First Aid & CPR"
       },
       {
         "title": "vis-à-vis – difficult conversations",
-        "badge": "Beta",
+        "badge": "Now released",
         "description": "An AI simulation of difficult conversations, where you talk face to face with a worried patient, a relative in shock or a citizen in crisis. The conversation takes place as a live video call or a phone call and is then evaluated against the case's professional criteria. The focus is concrete feedback and focus points for the next conversation.",
         "highlights": [
           "Video or phone conversation with an AI character",
@@ -296,7 +300,8 @@
   "visavis": {
     "meta_title": "vis-à-vis – practise difficult conversations with an AI character | Nordic Emergency Solutions",
     "meta_description": "Practise the difficult conversation with a realistic patient, relative or citizen on video or phone – and get a score, feedback and focus points based on the case’s professional criteria.",
-    "badge": "Beta",
+    "badge": "Now released",
+    "badge_text": "vis-à-vis is out of beta and ready to use.",
     "heading": "vis-à-vis",
     "tagline": "Practise the conversations that matter – face to face with an AI character.",
     "lead": "vis-à-vis is a conversation training platform where you practise the difficult conversation with a realistic person on video or phone: a worried patient, a relative in shock or a citizen in crisis. Afterwards the conversation is evaluated against the case’s professional criteria, so you know what went well and what to work on next time.",
@@ -423,7 +428,7 @@
         },
         {
           "q": "How do we get started?",
-          "a": "Get in touch and we will show you the platform and talk about which conversations you want to train. vis-à-vis is in beta, and we are happy to help with the first cases."
+          "a": "Get in touch and we will show you the platform and talk about which conversations you want to train. We are happy to help with the first cases."
         }
       ]
     },
@@ -431,6 +436,298 @@
       "heading": "Want to try vis-à-vis?",
       "text": "Get in touch and we will show you the platform and answer questions about anything from cases and pricing to implementation at your organisation.",
       "button": "Contact us"
+    }
+  },
+  "products": {
+    "nesonline": {
+      "name": "NES Online",
+      "meta_title": "NES Online – multi-agency emergency response training in VR",
+      "meta_description": "Train major incidents in VR: police, fire, health and command in the same scenario, at the same time. Full scale from one participant, with recording and debriefing in VR.",
+      "heading": "VR training for emergency services",
+      "tagline": "Police, fire, health and command train the same incident at the same time — each in their own role.",
+      "lead": "NES Online is a multi-user platform for VR training of major incidents such as mass casualties, terror attacks and serious accidents. Participants can be in different rooms, cities or countries, and the rest of the scenario is computer-controlled. That lets you practise communication, command and handover again and again, without a training ground or role players.",
+      "facts": {
+        "heading": "At a glance",
+        "items": [
+          {
+            "label": "Participants",
+            "value": "From one participant. One simulator operator handles up to four."
+          },
+          {
+            "label": "Equipment",
+            "value": "One VR headset per participant and an ordinary PC for the operator. The app runs directly on the headset."
+          },
+          {
+            "label": "Space",
+            "value": "3 × 3 metres of clear floor per participant."
+          },
+          {
+            "label": "Environment",
+            "value": "A school recreated 1:1 in 3D. More environments are in development."
+          },
+          {
+            "label": "Hosting",
+            "value": "Cloud in the EU, on your own server or locally on the headset."
+          },
+          {
+            "label": "Price",
+            "value": "Get in touch for a quote based on your needs."
+          }
+        ]
+      },
+      "how": {
+        "heading": "How it works",
+        "intro": "A simulator operator (gamemaster) runs the exercise from a PC, while an instructor leads the training inside VR.",
+        "steps": [
+          {
+            "title": "Build the scenario",
+            "text": "The operator chooses the environment, places casualties and civilians and sets up radio channels."
+          },
+          {
+            "title": "Brief in VR",
+            "text": "The instructor gathers the team in the virtual world. The team walks through the site and makes a plan."
+          },
+          {
+            "title": "Run the exercise",
+            "text": "The operator moves casualties, speaks for them and raises the pressure if it is going too smoothly."
+          },
+          {
+            "title": "Debrief in VR",
+            "text": "The exercise is recorded from every angle, so participants can watch themselves and each other."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Who it is for",
+        "text": "NES Online is for police, fire and rescue, ambulance services and other health professionals, and for the incident commanders and staff who coordinate them. Control rooms, medical dispatch and command staff can take part by radio from a PC, without a headset."
+      },
+      "features": {
+        "heading": "What you can train",
+        "intro": "The platform supports five levels, from the individual to the entire emergency plan. They can be combined in the same scenario.",
+        "items": [
+          {
+            "title": "The individual",
+            "text": "Personal skills, radio communication and understanding of roles in a full-scale scenario."
+          },
+          {
+            "title": "Within one service",
+            "text": "Police can practise building clearance, for example, and health teams triage and mass casualties with their colleagues."
+          },
+          {
+            "title": "Across services",
+            "text": "Police, fire and health handle the same incident together, where coordination most often breaks down."
+          },
+          {
+            "title": "Command and coordination",
+            "text": "Incident commanders train their real role and chain of command, without a large exercise to train a single commander."
+          },
+          {
+            "title": "The emergency plan",
+            "text": "Test the plan and changes to it virtually, before they have to hold up in reality."
+          },
+          {
+            "title": "Radio discipline",
+            "text": "All communication goes through simulated radios that look and work like the participants’ own. The operator can listen in on every channel."
+          },
+          {
+            "title": "Treatment under time pressure",
+            "text": "Casualties have their own injuries, pulse, breathing and behaviour. Dressings, tourniquets and pain relief take as long as they do in reality."
+          },
+          {
+            "title": "Evaluation based on data",
+            "text": "Positions, treatments, triage decisions and radio traffic are saved, so you can see whether an error lies with people or with the plan."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "In use today",
+        "text": "NES Online has been used for joint training with ambulance, police and fire & rescue in Esbjerg, Denmark, for training health professionals in Nuuk, Greenland, and in an academy module at DAPUC, the Danish prehospital training centre."
+      },
+      "security": {
+        "heading": "Security and data",
+        "text": "With cloud hosting, data is processed in the EU/EEA with no transfer to third countries, and Nordic Emergency Solutions is the customer’s data processor. The network component can also run on your own network without a permanent internet connection, so you can train on closed networks. Access is controlled by user login and licences assigned by the organisation."
+      },
+      "faq": {
+        "heading": "Questions and answers",
+        "items": [
+          {
+            "q": "What is NES Online?",
+            "a": "A platform from Nordic Emergency Solutions for VR training of major incidents. Police, fire, health and command train the same scenario at the same time, each in their own role."
+          },
+          {
+            "q": "VR or a full-scale exercise?",
+            "a": "A full-scale exercise takes weeks of planning, role players and a suitable location, and it is hard to repeat. In NES Online a full-scale scenario can be run with one participant, repeated and reviewed afterwards in VR. That makes VR especially suited to frequent training of communication, command and teamwork."
+          },
+          {
+            "q": "How many people do we need?",
+            "a": "One participant is enough, because the rest of the scenario is computer-controlled. One simulator operator handles up to four participants."
+          },
+          {
+            "q": "Do we have to be in the same place?",
+            "a": "No. With cloud hosting, participants can train together from different locations over an ordinary internet connection."
+          },
+          {
+            "q": "Which scenarios are available?",
+            "a": "The platform currently comes with a school recreated 1:1 in 3D, used for training school shootings among other things. Fires, tunnel and bridge accidents, explosions and flooding are in development."
+          },
+          {
+            "q": "Can we run the exercises ourselves?",
+            "a": "Yes. Through Academy we train your own simulator operators and instructors, so the training can be anchored in your organisation."
+          },
+          {
+            "q": "What does VR emergency response training cost?",
+            "a": "Tell us who will be training and how you want to host the platform, and we will send you a quote."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Want to see NES Online in use?",
+        "text": "We are happy to show you the platform and discuss how your own scenarios and chains of command can be set up.",
+        "button": "Contact us"
+      }
+    },
+    "hlr": {
+      "name": "NES First Aid & CPR",
+      "meta_title": "NES First Aid & CPR – practise CPR in VR | Nordic Emergency Solutions",
+      "meta_description": "Practise CPR in VR with your own hands and feedback on every compression. 10–20 minutes per session on a Meta Quest headset, with no PC, cables or controllers.",
+      "heading": "CPR training in VR",
+      "tagline": "Practise CPR with your own hands — and get real-time feedback on every single compression.",
+      "lead": "NES First Aid & CPR is a VR app where a person collapses in front of you and you have to save them, step by step. CPR quality drops markedly as early as 3–6 months after a course. Short sessions of 10–20 minutes keep the skill fresh, during a shift when things are quiet.",
+      "facts": {
+        "heading": "At a glance",
+        "items": [
+          {
+            "label": "Duration",
+            "value": "10–20 minutes per session. The time can be adjusted."
+          },
+          {
+            "label": "Equipment",
+            "value": "A Meta Quest headset. No PC, cables or controllers."
+          },
+          {
+            "label": "Space",
+            "value": "A little clear floor space."
+          },
+          {
+            "label": "Participants",
+            "value": "Alone or together online, also with observers."
+          },
+          {
+            "label": "Languages",
+            "value": "Speech and text in Danish and English."
+          },
+          {
+            "label": "Price",
+            "value": "Get in touch for a quote based on your needs."
+          }
+        ]
+      },
+      "how": {
+        "heading": "A cardiac arrest from start to finish",
+        "intro": "Put on the headset, calibrate your hands in the CPR position and begin.",
+        "steps": [
+          {
+            "title": "Check for a response",
+            "text": "Place both hands on the person and speak to them."
+          },
+          {
+            "title": "Call 112",
+            "text": "Make the call. A volunteer responder is sent with a defibrillator."
+          },
+          {
+            "title": "Open the airway",
+            "text": "Pull the jaw forward."
+          },
+          {
+            "title": "Check breathing",
+            "text": "Ear to the mouth and eyes on the chest for 10 seconds."
+          },
+          {
+            "title": "Give CPR 30:2",
+            "text": "30 compressions and 2 rescue breaths, over and over."
+          },
+          {
+            "title": "Use the defibrillator",
+            "text": "Place the pads, follow the voice, stand clear and deliver the shock."
+          }
+        ]
+      },
+      "audience": {
+        "heading": "Who it is for",
+        "text": "The training is for health professionals and for companies that want to keep their employees’ CPR skills fresh between courses. It can be done at the workplace, without taking anyone away from their work for half a day."
+      },
+      "features": {
+        "heading": "Every compression is measured",
+        "intro": "You get help along the way and an overall result afterwards.",
+        "items": [
+          {
+            "title": "Your own hands",
+            "text": "Hand tracking follows your hands directly, and calibration ensures they are correctly placed on the chest."
+          },
+          {
+            "title": "A defibrillator that talks",
+            "text": "The defibrillator guides you like a real AED: “Push faster”, “Push slower”, “Good compressions”."
+          },
+          {
+            "title": "Results after every attempt",
+            "text": "See your rate, the number of compressions and breaths, and the share of compressions that were effective."
+          },
+          {
+            "title": "Response times",
+            "text": "See how quickly 112 was called, CPR was started and the defibrillator was fetched."
+          },
+          {
+            "title": "Three levels of difficulty",
+            "text": "Choose easy, medium or hard, and get help as audio, text or hologram."
+          },
+          {
+            "title": "Try again with one tap",
+            "text": "You get an overall score and can start again straight away."
+          }
+        ]
+      },
+      "experience": {
+        "heading": "In use today",
+        "text": "The training has been tried out in an intensive care unit and sold to private companies. A senior consultant at the unit said afterwards: “Seven intensive care nurses and I learned so much in under three hours – in the middle of the workflow of a busy intensive care unit.” (Translated from Danish.)"
+      },
+      "faq": {
+        "heading": "Questions and answers",
+        "items": [
+          {
+            "q": "What is NES First Aid & CPR?",
+            "a": "A VR app from Nordic Emergency Solutions where you practise a cardiac arrest from start to finish: response, calling 112, airway, breathing, CPR and defibrillator."
+          },
+          {
+            "q": "Which headset do we need?",
+            "a": "A Meta Quest headset. The app runs directly on it, with no PC, cables or controllers."
+          },
+          {
+            "q": "How long does a session take?",
+            "a": "10–20 minutes, and the time can be adjusted."
+          },
+          {
+            "q": "How are compressions measured?",
+            "a": "The headset tracks your hands. Afterwards you see your average rate, the number of compressions and breaths, and the share of compressions that were effective."
+          },
+          {
+            "q": "Can we train as a team?",
+            "a": "You can train together online and have observers with you. Team training for three with fixed roles is in development."
+          },
+          {
+            "q": "Which languages is it available in?",
+            "a": "Speech and text are available in Danish and English."
+          },
+          {
+            "q": "What does CPR training in VR cost?",
+            "a": "Tell us how many people will be training, and we will send you a quote. There is also a trial version that does not require an account."
+          }
+        ]
+      },
+      "contact": {
+        "heading": "Want to try it yourself?",
+        "text": "Get in touch, and we will arrange for you to try the training first-hand.",
+        "button": "Contact us"
+      }
     }
   },
   "status": {
@@ -472,7 +769,10 @@
         "name": "NES Online",
         "description": "Portal for VR training"
       },
-      "nesonlinelogin": { "name": "Sign-in", "description": "Sign-in for NES Online" },
+      "nesonlinelogin": {
+        "name": "Sign-in",
+        "description": "Sign-in for NES Online"
+      },
       "site": {
         "name": "nordicemergency.dk",
         "description": "Website"
